@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "exam_schedule_subject_id": 1,
+        "student_id": 1,
+        "marks_obtained_th": "40.00",
+        "marks_obtained_pr": "14.00",
+        "is_absent": 0,
+        "remarks": null,
+        "entered_by": 1,
+        "created_at": "2026-07-06 08:19:20",
+        "updated_at": "2026-07-06 08:19:20"
+    },
+    {
+        "id": 2,
+        "exam_schedule_subject_id": 2,
+        "student_id": 1,
+        "marks_obtained_th": "45.00",
+        "marks_obtained_pr": "13.00",
+        "is_absent": 0,
+        "remarks": null,
+        "entered_by": 1,
+        "created_at": "2026-07-06 08:19:20",
+        "updated_at": "2026-07-06 08:19:20"
+    },
+    {
+        "id": 3,
+        "exam_schedule_subject_id": 3,
+        "student_id": 1,
+        "marks_obtained_th": "50.00",
+        "marks_obtained_pr": "16.00",
+        "is_absent": 0,
+        "remarks": null,
+        "entered_by": 1,
+        "created_at": "2026-07-06 08:19:20",
+        "updated_at": "2026-07-06 08:19:20"
+    },
+    {
+        "id": 4,
+        "exam_schedule_subject_id": 4,
+        "student_id": 1,
+        "marks_obtained_th": "56.00",
+        "marks_obtained_pr": "19.00",
+        "is_absent": 0,
+        "remarks": null,
+        "entered_by": 1,
+        "created_at": "2026-07-06 08:21:26",
+        "updated_at": "2026-07-06 08:21:26"
+    },
+    {
+        "id": 5,
+        "exam_schedule_subject_id": 5,
+        "student_id": 1,
+        "marks_obtained_th": "49.00",
+        "marks_obtained_pr": "17.00",
+        "is_absent": 0,
+        "remarks": null,
+        "entered_by": 1,
+        "created_at": "2026-07-06 08:21:26",
+        "updated_at": "2026-07-06 08:21:26"
+    },
+    {
+        "id": 6,
+        "exam_schedule_subject_id": 6,
+        "student_id": 1,
+        "marks_obtained_th": "20.00",
+        "marks_obtained_pr": "20.00",
+        "is_absent": 0,
+        "remarks": null,
+        "entered_by": 1,
+        "created_at": "2026-07-06 08:21:26",
+        "updated_at": "2026-07-08 08:10:14"
+    },
+    {
+        "id": 7,
+        "exam_schedule_subject_id": 7,
+        "student_id": 2,
+        "marks_obtained_th": "70.00",
+        "marks_obtained_pr": "20.00",
+        "is_absent": 0,
+        "remarks": "This is great to go.",
+        "entered_by": 1,
+        "created_at": "2026-07-08 07:31:55",
+        "updated_at": "2026-07-08 07:32:25"
+    },
+    {
+        "id": 8,
+        "exam_schedule_subject_id": 8,
+        "student_id": 2,
+        "marks_obtained_th": "55.00",
+        "marks_obtained_pr": "16.00",
+        "is_absent": 0,
+        "remarks": "Hello Broi I am fail",
+        "entered_by": 1,
+        "created_at": "2026-07-08 07:31:55",
+        "updated_at": "2026-07-08 07:34:33"
+    },
+    {
+        "id": 9,
+        "exam_schedule_subject_id": 7,
+        "student_id": 4,
+        "marks_obtained_th": "40.00",
+        "marks_obtained_pr": "10.00",
+        "is_absent": 0,
+        "remarks": "The boy have to work hard on this more",
+        "entered_by": 1,
+        "created_at": "2026-07-09 07:07:24",
+        "updated_at": "2026-07-09 07:07:24"
+    },
+    {
+        "id": 10,
+        "exam_schedule_subject_id": 8,
+        "student_id": 4,
+        "marks_obtained_th": "40.00",
+        "marks_obtained_pr": "10.00",
+        "is_absent": 0,
+        "remarks": "Work hard",
+        "entered_by": 1,
+        "created_at": "2026-07-09 07:07:24",
+        "updated_at": "2026-07-09 07:07:24"
+    }
+]

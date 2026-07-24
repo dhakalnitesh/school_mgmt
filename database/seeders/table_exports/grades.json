@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "One",
+        "code": "Grade-1",
+        "level": "school",
+        "created_at": "2026-07-06 07:49:13",
+        "updated_at": "2026-07-06 07:49:13"
+    },
+    {
+        "id": 2,
+        "name": "Two",
+        "code": "Grade-Two",
+        "level": "school",
+        "created_at": "2026-07-06 07:49:35",
+        "updated_at": "2026-07-06 07:49:35"
+    },
+    {
+        "id": 3,
+        "name": "Three",
+        "code": "Grade_three",
+        "level": "school",
+        "created_at": "2026-07-06 07:49:58",
+        "updated_at": "2026-07-06 07:49:58"
+    }
+]

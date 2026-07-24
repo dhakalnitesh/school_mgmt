@@ -1,0 +1,5210 @@
+[
+    {
+        "id": 1,
+        "district_id": 1,
+        "municipal_name": "Phungling Municipality",
+        "created_at": "2019-01-06 05:34:13",
+        "updated_at": "2019-01-06 05:34:13"
+    },
+    {
+        "id": 2,
+        "district_id": 1,
+        "municipal_name": "Aatharai Triveni",
+        "created_at": "2019-01-06 05:35:23",
+        "updated_at": "2019-01-06 05:35:23"
+    },
+    {
+        "id": 3,
+        "district_id": 1,
+        "municipal_name": "Sidingawa",
+        "created_at": "2019-01-06 10:04:10",
+        "updated_at": "2019-01-06 10:04:10"
+    },
+    {
+        "id": 4,
+        "district_id": 1,
+        "municipal_name": "Phakatanglung",
+        "created_at": "2019-01-06 10:04:22",
+        "updated_at": "2019-01-06 10:04:22"
+    },
+    {
+        "id": 5,
+        "district_id": 1,
+        "municipal_name": "Mikwa Khola",
+        "created_at": "2019-01-06 10:04:49",
+        "updated_at": "2019-01-06 10:04:49"
+    },
+    {
+        "id": 6,
+        "district_id": 1,
+        "municipal_name": "Meringden",
+        "created_at": "2019-01-06 10:05:03",
+        "updated_at": "2019-01-06 10:05:03"
+    },
+    {
+        "id": 7,
+        "district_id": 1,
+        "municipal_name": "Maiwa Khola",
+        "created_at": "2019-01-06 10:05:13",
+        "updated_at": "2019-01-06 10:05:13"
+    },
+    {
+        "id": 8,
+        "district_id": 1,
+        "municipal_name": "Pathibhara Yangbarak",
+        "created_at": "2019-01-06 10:05:26",
+        "updated_at": "2019-01-06 10:05:26"
+    },
+    {
+        "id": 9,
+        "district_id": 1,
+        "municipal_name": "Sirijunga",
+        "created_at": "2019-01-06 10:05:39",
+        "updated_at": "2019-01-06 10:05:39"
+    },
+    {
+        "id": 10,
+        "district_id": 2,
+        "municipal_name": "Phidim Municipality",
+        "created_at": "2019-01-06 10:06:36",
+        "updated_at": "2019-01-06 10:06:36"
+    },
+    {
+        "id": 11,
+        "district_id": 2,
+        "municipal_name": "Phalelung",
+        "created_at": "2019-01-06 10:07:08",
+        "updated_at": "2019-01-06 10:07:08"
+    },
+    {
+        "id": 12,
+        "district_id": 2,
+        "municipal_name": "Palgunanda",
+        "created_at": "2019-01-06 10:08:33",
+        "updated_at": "2019-01-06 10:08:33"
+    },
+    {
+        "id": 13,
+        "district_id": 2,
+        "municipal_name": "Hilihang",
+        "created_at": "2019-01-06 10:09:04",
+        "updated_at": "2019-01-06 10:09:04"
+    },
+    {
+        "id": 14,
+        "district_id": 2,
+        "municipal_name": "Kummayak",
+        "created_at": "2019-01-06 10:09:30",
+        "updated_at": "2019-01-06 10:09:30"
+    },
+    {
+        "id": 15,
+        "district_id": 2,
+        "municipal_name": "Miklajung",
+        "created_at": "2019-01-06 10:09:55",
+        "updated_at": "2019-01-06 10:09:55"
+    },
+    {
+        "id": 16,
+        "district_id": 2,
+        "municipal_name": "Tumbewa",
+        "created_at": "2019-01-06 10:10:21",
+        "updated_at": "2019-01-06 10:10:21"
+    },
+    {
+        "id": 17,
+        "district_id": 2,
+        "municipal_name": "Yangbarak",
+        "created_at": "2019-01-06 10:10:45",
+        "updated_at": "2019-01-06 10:10:45"
+    },
+    {
+        "id": 18,
+        "district_id": 3,
+        "municipal_name": "Ilam Municipality",
+        "created_at": "2019-01-06 10:19:27",
+        "updated_at": "2019-01-06 10:19:27"
+    },
+    {
+        "id": 19,
+        "district_id": 3,
+        "municipal_name": "Deumai Municipality",
+        "created_at": "2019-01-06 10:19:27",
+        "updated_at": "2019-01-06 10:19:27"
+    },
+    {
+        "id": 20,
+        "district_id": 3,
+        "municipal_name": "Mai Municipality",
+        "created_at": "2019-01-06 10:21:07",
+        "updated_at": "2019-01-06 10:21:07"
+    },
+    {
+        "id": 21,
+        "district_id": 3,
+        "municipal_name": "Suryodaya Municipality",
+        "created_at": "2019-01-06 10:21:07",
+        "updated_at": "2019-01-06 10:21:07"
+    },
+    {
+        "id": 22,
+        "district_id": 3,
+        "municipal_name": "Phakaphokthum",
+        "created_at": "2019-01-06 10:21:53",
+        "updated_at": "2019-01-06 10:21:53"
+    },
+    {
+        "id": 23,
+        "district_id": 3,
+        "municipal_name": "Chulachuli",
+        "created_at": "2019-01-06 10:22:07",
+        "updated_at": "2019-01-06 10:22:07"
+    },
+    {
+        "id": 24,
+        "district_id": 3,
+        "municipal_name": "Mai Jogmai",
+        "created_at": "2019-01-06 10:22:54",
+        "updated_at": "2019-01-06 10:22:54"
+    },
+    {
+        "id": 25,
+        "district_id": 3,
+        "municipal_name": "Mangsebung",
+        "created_at": "2019-01-06 10:23:22",
+        "updated_at": "2019-01-06 10:23:22"
+    },
+    {
+        "id": 26,
+        "district_id": 3,
+        "municipal_name": "Rong",
+        "created_at": "2019-01-06 10:23:41",
+        "updated_at": "2019-01-06 10:23:41"
+    },
+    {
+        "id": 27,
+        "district_id": 3,
+        "municipal_name": "Sandakpur",
+        "created_at": "2019-01-06 10:23:57",
+        "updated_at": "2019-01-06 10:23:57"
+    },
+    {
+        "id": 28,
+        "district_id": 4,
+        "municipal_name": "MechiNagar Municipality",
+        "created_at": "2019-01-06 10:25:32",
+        "updated_at": "2019-01-06 10:25:32"
+    },
+    {
+        "id": 29,
+        "district_id": 4,
+        "municipal_name": "Damak Municipality",
+        "created_at": "2019-01-06 10:25:49",
+        "updated_at": "2019-01-06 10:25:49"
+    },
+    {
+        "id": 30,
+        "district_id": 4,
+        "municipal_name": "Kankai Municipality",
+        "created_at": "2019-01-06 10:26:13",
+        "updated_at": "2019-01-06 10:26:13"
+    },
+    {
+        "id": 31,
+        "district_id": 4,
+        "municipal_name": "Bhadrapur Municipality",
+        "created_at": "2019-01-06 10:26:30",
+        "updated_at": "2019-01-06 10:26:30"
+    },
+    {
+        "id": 32,
+        "district_id": 4,
+        "municipal_name": "Arjundhara Municipality",
+        "created_at": "2019-01-06 10:26:49",
+        "updated_at": "2019-01-06 10:26:49"
+    },
+    {
+        "id": 33,
+        "district_id": 4,
+        "municipal_name": "ShivaSatakshi Municipality",
+        "created_at": "2019-01-06 10:27:07",
+        "updated_at": "2019-01-06 10:27:07"
+    },
+    {
+        "id": 34,
+        "district_id": 4,
+        "municipal_name": "Gauradaha Municipality",
+        "created_at": "2019-01-06 10:27:20",
+        "updated_at": "2019-01-06 10:27:20"
+    },
+    {
+        "id": 35,
+        "district_id": 4,
+        "municipal_name": "Birtamod Municipality",
+        "created_at": "2019-01-06 10:27:38",
+        "updated_at": "2019-01-06 10:27:38"
+    },
+    {
+        "id": 36,
+        "district_id": 4,
+        "municipal_name": "Kamal",
+        "created_at": "2019-01-06 10:27:58",
+        "updated_at": "2019-01-06 10:27:58"
+    },
+    {
+        "id": 37,
+        "district_id": 4,
+        "municipal_name": "Gaurigunj",
+        "created_at": "2019-01-06 10:28:11",
+        "updated_at": "2019-01-06 10:28:11"
+    },
+    {
+        "id": 38,
+        "district_id": 4,
+        "municipal_name": "Barhadashi",
+        "created_at": "2019-01-06 10:28:24",
+        "updated_at": "2019-01-06 10:28:24"
+    },
+    {
+        "id": 39,
+        "district_id": 4,
+        "municipal_name": "Jhapa Gaunpalika",
+        "created_at": "2019-01-06 10:28:40",
+        "updated_at": "2019-01-06 10:28:40"
+    },
+    {
+        "id": 40,
+        "district_id": 4,
+        "municipal_name": "BuddaShanti",
+        "created_at": "2019-01-06 10:28:52",
+        "updated_at": "2019-01-06 10:28:52"
+    },
+    {
+        "id": 41,
+        "district_id": 4,
+        "municipal_name": "Haldibari",
+        "created_at": "2019-01-06 10:29:09",
+        "updated_at": "2019-01-06 10:29:09"
+    },
+    {
+        "id": 42,
+        "district_id": 4,
+        "municipal_name": "Kanchankawal",
+        "created_at": "2019-01-06 10:29:20",
+        "updated_at": "2019-01-06 10:29:20"
+    },
+    {
+        "id": 43,
+        "district_id": 5,
+        "municipal_name": "Biratnagar Sub-Metrpolitan",
+        "created_at": "2019-01-06 10:29:44",
+        "updated_at": "2019-01-06 10:29:44"
+    },
+    {
+        "id": 44,
+        "district_id": 5,
+        "municipal_name": "Belbari Municipality",
+        "created_at": "2019-01-06 10:30:50",
+        "updated_at": "2019-01-06 10:30:50"
+    },
+    {
+        "id": 45,
+        "district_id": 5,
+        "municipal_name": "Letang Municipality",
+        "created_at": "2019-01-06 10:31:24",
+        "updated_at": "2019-01-06 10:31:24"
+    },
+    {
+        "id": 46,
+        "district_id": 5,
+        "municipal_name": "Pathari-Sanishchare Municiplaity",
+        "created_at": "2019-01-06 10:31:41",
+        "updated_at": "2019-01-06 10:31:41"
+    },
+    {
+        "id": 47,
+        "district_id": 5,
+        "municipal_name": "Rangeli Municipality",
+        "created_at": "2019-01-06 10:32:32",
+        "updated_at": "2019-01-06 10:32:32"
+    },
+    {
+        "id": 48,
+        "district_id": 5,
+        "municipal_name": "Ratuwamai Municipality",
+        "created_at": "2019-01-06 10:32:47",
+        "updated_at": "2019-01-06 10:32:47"
+    },
+    {
+        "id": 49,
+        "district_id": 5,
+        "municipal_name": "Sunbarshi Municiplaity",
+        "created_at": "2019-01-06 10:33:03",
+        "updated_at": "2019-01-06 10:33:03"
+    },
+    {
+        "id": 50,
+        "district_id": 5,
+        "municipal_name": "Urlabari Municipality",
+        "created_at": "2019-01-06 10:33:18",
+        "updated_at": "2019-01-06 10:33:18"
+    },
+    {
+        "id": 51,
+        "district_id": 5,
+        "municipal_name": "SundarHaraincha Municipality",
+        "created_at": "2019-01-06 10:33:34",
+        "updated_at": "2019-01-06 10:33:34"
+    },
+    {
+        "id": 52,
+        "district_id": 5,
+        "municipal_name": "BudhiGanga",
+        "created_at": "2019-01-06 10:33:50",
+        "updated_at": "2019-01-06 10:33:50"
+    },
+    {
+        "id": 53,
+        "district_id": 5,
+        "municipal_name": "Dhanpalthan",
+        "created_at": "2019-01-06 10:34:03",
+        "updated_at": "2019-01-06 10:34:03"
+    },
+    {
+        "id": 54,
+        "district_id": 5,
+        "municipal_name": "Gramthan",
+        "created_at": "2019-01-06 10:34:16",
+        "updated_at": "2019-01-06 10:34:16"
+    },
+    {
+        "id": 55,
+        "district_id": 5,
+        "municipal_name": "Jahada",
+        "created_at": "2019-01-06 10:34:33",
+        "updated_at": "2019-01-06 10:34:33"
+    },
+    {
+        "id": 56,
+        "district_id": 5,
+        "municipal_name": "Kanepokhari",
+        "created_at": "2019-01-06 10:35:17",
+        "updated_at": "2019-01-06 10:35:17"
+    },
+    {
+        "id": 57,
+        "district_id": 5,
+        "municipal_name": "Katahari",
+        "created_at": "2019-01-06 10:35:27",
+        "updated_at": "2019-01-06 10:35:27"
+    },
+    {
+        "id": 58,
+        "district_id": 5,
+        "municipal_name": "Kerabari",
+        "created_at": "2019-01-06 10:35:54",
+        "updated_at": "2019-01-06 10:35:54"
+    },
+    {
+        "id": 59,
+        "district_id": 5,
+        "municipal_name": "Miklajung",
+        "created_at": "2019-01-06 10:36:08",
+        "updated_at": "2019-01-06 10:36:08"
+    },
+    {
+        "id": 60,
+        "district_id": 6,
+        "municipal_name": "Itahari Sub-Metropolitan",
+        "created_at": "2019-01-06 10:36:34",
+        "updated_at": "2019-01-06 10:36:34"
+    },
+    {
+        "id": 61,
+        "district_id": 6,
+        "municipal_name": "Dharan Sub-Metropolitan",
+        "created_at": "2019-01-06 10:37:40",
+        "updated_at": "2019-01-06 10:37:40"
+    },
+    {
+        "id": 62,
+        "district_id": 6,
+        "municipal_name": "Inaruwa Municipality",
+        "created_at": "2019-01-06 10:37:57",
+        "updated_at": "2019-01-06 10:37:57"
+    },
+    {
+        "id": 63,
+        "district_id": 6,
+        "municipal_name": "Duhabi Municipality",
+        "created_at": "2019-01-06 10:38:12",
+        "updated_at": "2019-01-06 10:38:12"
+    },
+    {
+        "id": 64,
+        "district_id": 6,
+        "municipal_name": "Ramdhuni Municipality",
+        "created_at": "2019-01-06 10:38:26",
+        "updated_at": "2019-01-06 10:38:26"
+    },
+    {
+        "id": 65,
+        "district_id": 6,
+        "municipal_name": "Baraha Municipality",
+        "created_at": "2019-01-06 10:38:39",
+        "updated_at": "2019-01-06 10:38:39"
+    },
+    {
+        "id": 66,
+        "district_id": 6,
+        "municipal_name": "Dewangunj",
+        "created_at": "2019-01-06 10:38:59",
+        "updated_at": "2019-01-06 10:38:59"
+    },
+    {
+        "id": 67,
+        "district_id": 6,
+        "municipal_name": "Koshi",
+        "created_at": "2019-01-06 10:39:12",
+        "updated_at": "2019-01-06 10:39:12"
+    },
+    {
+        "id": 68,
+        "district_id": 6,
+        "municipal_name": "Gadhi",
+        "created_at": "2019-01-06 10:39:24",
+        "updated_at": "2019-01-06 10:39:24"
+    },
+    {
+        "id": 69,
+        "district_id": 6,
+        "municipal_name": "Barju",
+        "created_at": "2019-01-06 10:39:42",
+        "updated_at": "2019-01-06 10:39:42"
+    },
+    {
+        "id": 70,
+        "district_id": 6,
+        "municipal_name": "Bhokraha",
+        "created_at": "2019-01-06 10:39:55",
+        "updated_at": "2019-01-06 10:39:55"
+    },
+    {
+        "id": 71,
+        "district_id": 6,
+        "municipal_name": "Harinagara",
+        "created_at": "2019-01-06 10:40:21",
+        "updated_at": "2019-01-06 10:40:21"
+    },
+    {
+        "id": 72,
+        "district_id": 7,
+        "municipal_name": "Pakhribas Municipality",
+        "created_at": "2019-01-06 10:41:33",
+        "updated_at": "2019-01-06 10:41:33"
+    },
+    {
+        "id": 73,
+        "district_id": 7,
+        "municipal_name": "Dhankuta Municipality",
+        "created_at": "2019-01-06 10:41:53",
+        "updated_at": "2019-01-06 10:41:53"
+    },
+    {
+        "id": 74,
+        "district_id": 7,
+        "municipal_name": "Mahalaxmi Municipality",
+        "created_at": "2019-01-06 10:42:08",
+        "updated_at": "2019-01-06 10:42:08"
+    },
+    {
+        "id": 75,
+        "district_id": 7,
+        "municipal_name": "SanguriGadhi",
+        "created_at": "2019-01-06 10:42:24",
+        "updated_at": "2019-01-06 10:42:24"
+    },
+    {
+        "id": 79,
+        "district_id": 7,
+        "municipal_name": "Khalsa Chhintang Sahidbhumi",
+        "created_at": "2019-01-06 10:42:38",
+        "updated_at": "2019-01-06 10:42:38"
+    },
+    {
+        "id": 80,
+        "district_id": 7,
+        "municipal_name": "Chhathar Jorpati",
+        "created_at": "2019-01-06 10:42:50",
+        "updated_at": "2019-01-06 10:42:50"
+    },
+    {
+        "id": 81,
+        "district_id": 7,
+        "municipal_name": "Chaubise",
+        "created_at": "2019-01-06 10:43:02",
+        "updated_at": "2019-01-06 10:43:02"
+    },
+    {
+        "id": 82,
+        "district_id": 8,
+        "municipal_name": "Myanglung Municipality",
+        "created_at": "2019-01-06 10:43:21",
+        "updated_at": "2019-01-06 10:43:21"
+    },
+    {
+        "id": 83,
+        "district_id": 8,
+        "municipal_name": "Laligurans Municipality",
+        "created_at": "2019-01-06 10:43:36",
+        "updated_at": "2019-01-06 10:43:36"
+    },
+    {
+        "id": 84,
+        "district_id": 8,
+        "municipal_name": "Aatharai",
+        "created_at": "2019-01-06 10:43:53",
+        "updated_at": "2019-01-06 10:43:53"
+    },
+    {
+        "id": 85,
+        "district_id": 8,
+        "municipal_name": "Chhathar",
+        "created_at": "2019-01-06 10:44:06",
+        "updated_at": "2019-01-06 10:44:06"
+    },
+    {
+        "id": 86,
+        "district_id": 8,
+        "municipal_name": "Phedap",
+        "created_at": "2019-01-06 10:44:22",
+        "updated_at": "2019-01-06 10:44:22"
+    },
+    {
+        "id": 87,
+        "district_id": 8,
+        "municipal_name": "Menchayayem",
+        "created_at": "2019-01-06 10:45:01",
+        "updated_at": "2019-01-06 10:45:01"
+    },
+    {
+        "id": 88,
+        "district_id": 9,
+        "municipal_name": "Chainpur Municipality",
+        "created_at": "2019-01-06 10:45:51",
+        "updated_at": "2019-01-06 10:45:51"
+    },
+    {
+        "id": 89,
+        "district_id": 9,
+        "municipal_name": "DharmaDevi Municipality",
+        "created_at": "2019-01-06 10:46:08",
+        "updated_at": "2019-01-06 10:46:08"
+    },
+    {
+        "id": 90,
+        "district_id": 9,
+        "municipal_name": "Khadbari Municipality",
+        "created_at": "2019-01-06 10:46:20",
+        "updated_at": "2019-01-06 10:46:20"
+    },
+    {
+        "id": 91,
+        "district_id": 9,
+        "municipal_name": "Madi Municipality",
+        "created_at": "2019-01-06 10:47:07",
+        "updated_at": "2019-01-06 10:47:07"
+    },
+    {
+        "id": 92,
+        "district_id": 9,
+        "municipal_name": "PanchKhapan Municipality",
+        "created_at": "2019-01-06 10:47:19",
+        "updated_at": "2019-01-06 10:47:19"
+    },
+    {
+        "id": 93,
+        "district_id": 9,
+        "municipal_name": "Bhot Khola",
+        "created_at": "2019-01-06 10:47:46",
+        "updated_at": "2019-01-06 10:47:46"
+    },
+    {
+        "id": 94,
+        "district_id": 9,
+        "municipal_name": "Chichila",
+        "created_at": "2019-01-06 10:48:05",
+        "updated_at": "2019-01-06 10:48:05"
+    },
+    {
+        "id": 95,
+        "district_id": 9,
+        "municipal_name": "Makalu",
+        "created_at": "2019-01-06 10:48:17",
+        "updated_at": "2019-01-06 10:48:17"
+    },
+    {
+        "id": 96,
+        "district_id": 9,
+        "municipal_name": "Sabhapokhari",
+        "created_at": "2019-01-06 10:48:32",
+        "updated_at": "2019-01-06 10:48:32"
+    },
+    {
+        "id": 97,
+        "district_id": 9,
+        "municipal_name": "Silingchong",
+        "created_at": "2019-01-06 10:48:48",
+        "updated_at": "2019-01-06 10:48:48"
+    },
+    {
+        "id": 98,
+        "district_id": 10,
+        "municipal_name": "Bhojpur Municipality",
+        "created_at": "2019-01-06 10:50:14",
+        "updated_at": "2019-01-06 10:50:14"
+    },
+    {
+        "id": 99,
+        "district_id": 10,
+        "municipal_name": "Shadananda Municipality",
+        "created_at": "2019-01-06 10:50:56",
+        "updated_at": "2019-01-06 10:50:56"
+    },
+    {
+        "id": 100,
+        "district_id": 10,
+        "municipal_name": "Tyamke Maiyum",
+        "created_at": "2019-01-06 10:51:13",
+        "updated_at": "2019-01-06 10:51:13"
+    },
+    {
+        "id": 101,
+        "district_id": 10,
+        "municipal_name": "Ram Prasad Rai",
+        "created_at": "2019-01-06 10:51:38",
+        "updated_at": "2019-01-06 10:51:38"
+    },
+    {
+        "id": 102,
+        "district_id": 10,
+        "municipal_name": "Arun Gaunpalika",
+        "created_at": "2019-01-06 10:51:56",
+        "updated_at": "2019-01-06 10:51:56"
+    },
+    {
+        "id": 103,
+        "district_id": 10,
+        "municipal_name": "PauwaDungama",
+        "created_at": "2019-01-06 10:52:10",
+        "updated_at": "2019-01-06 10:52:10"
+    },
+    {
+        "id": 104,
+        "district_id": 10,
+        "municipal_name": "Salpasilichho",
+        "created_at": "2019-01-06 10:52:24",
+        "updated_at": "2019-01-06 10:52:24"
+    },
+    {
+        "id": 105,
+        "district_id": 10,
+        "municipal_name": "Aamchok",
+        "created_at": "2019-01-06 10:52:44",
+        "updated_at": "2019-01-06 10:52:44"
+    },
+    {
+        "id": 106,
+        "district_id": 10,
+        "municipal_name": "HatuwaGadhi",
+        "created_at": "2019-01-06 10:54:10",
+        "updated_at": "2019-01-06 10:54:10"
+    },
+    {
+        "id": 107,
+        "district_id": 11,
+        "municipal_name": "SoluDudhakund Municipality",
+        "created_at": "2019-01-06 10:54:37",
+        "updated_at": "2019-01-06 10:54:37"
+    },
+    {
+        "id": 108,
+        "district_id": 11,
+        "municipal_name": "Dudhakoshi",
+        "created_at": "2019-01-06 10:54:56",
+        "updated_at": "2019-01-06 10:54:56"
+    },
+    {
+        "id": 109,
+        "district_id": 11,
+        "municipal_name": "Khumbu PasangLhamu",
+        "created_at": "2019-01-06 10:55:34",
+        "updated_at": "2019-01-06 10:55:34"
+    },
+    {
+        "id": 110,
+        "district_id": 11,
+        "municipal_name": "Dudhakaushika",
+        "created_at": "2019-01-06 10:55:53",
+        "updated_at": "2019-01-06 10:55:53"
+    },
+    {
+        "id": 111,
+        "district_id": 11,
+        "municipal_name": "Necha Salyan",
+        "created_at": "2019-01-06 10:56:35",
+        "updated_at": "2019-01-06 10:56:35"
+    },
+    {
+        "id": 112,
+        "district_id": 11,
+        "municipal_name": "Maha Kulung",
+        "created_at": "2019-01-06 10:56:50",
+        "updated_at": "2019-01-06 10:56:50"
+    },
+    {
+        "id": 113,
+        "district_id": 11,
+        "municipal_name": "Likhu Pike",
+        "created_at": "2019-01-06 10:57:09",
+        "updated_at": "2019-01-06 10:57:09"
+    },
+    {
+        "id": 114,
+        "district_id": 11,
+        "municipal_name": "Sotang",
+        "created_at": "2019-01-06 10:57:24",
+        "updated_at": "2019-01-06 10:57:24"
+    },
+    {
+        "id": 115,
+        "district_id": 12,
+        "municipal_name": "SiddiCharan Municipality",
+        "created_at": "2019-01-06 10:58:14",
+        "updated_at": "2019-01-06 10:58:14"
+    },
+    {
+        "id": 116,
+        "district_id": 12,
+        "municipal_name": "Khiji Demba",
+        "created_at": "2019-01-06 10:58:14",
+        "updated_at": "2019-01-06 10:58:14"
+    },
+    {
+        "id": 117,
+        "district_id": 12,
+        "municipal_name": "Champadevi",
+        "created_at": "2019-01-06 10:58:40",
+        "updated_at": "2019-01-06 10:58:40"
+    },
+    {
+        "id": 118,
+        "district_id": 12,
+        "municipal_name": "ChishankhuGadhi",
+        "created_at": "2019-01-06 10:58:55",
+        "updated_at": "2019-01-06 10:58:55"
+    },
+    {
+        "id": 119,
+        "district_id": 12,
+        "municipal_name": "ManeBhanjyang",
+        "created_at": "2019-01-06 10:59:09",
+        "updated_at": "2019-01-06 10:59:09"
+    },
+    {
+        "id": 120,
+        "district_id": 12,
+        "municipal_name": "Molung",
+        "created_at": "2019-01-06 10:59:25",
+        "updated_at": "2019-01-06 10:59:25"
+    },
+    {
+        "id": 121,
+        "district_id": 12,
+        "municipal_name": "Likhu",
+        "created_at": "2019-01-06 10:59:40",
+        "updated_at": "2019-01-06 10:59:40"
+    },
+    {
+        "id": 122,
+        "district_id": 12,
+        "municipal_name": "Sunkoshi",
+        "created_at": "2019-01-06 10:59:52",
+        "updated_at": "2019-01-06 10:59:52"
+    },
+    {
+        "id": 123,
+        "district_id": 13,
+        "municipal_name": "Halesi Tuwachung Municipality",
+        "created_at": "2019-01-06 11:00:45",
+        "updated_at": "2019-01-06 11:00:45"
+    },
+    {
+        "id": 124,
+        "district_id": 13,
+        "municipal_name": "Rupakot Majhuwagadhi Municipality",
+        "created_at": "2019-01-06 11:01:04",
+        "updated_at": "2019-01-06 11:01:04"
+    },
+    {
+        "id": 125,
+        "district_id": 13,
+        "municipal_name": "Aiselukharka",
+        "created_at": "2019-01-06 11:01:20",
+        "updated_at": "2019-01-06 11:01:20"
+    },
+    {
+        "id": 126,
+        "district_id": 13,
+        "municipal_name": "Lamidanda",
+        "created_at": "2019-01-06 11:01:37",
+        "updated_at": "2019-01-06 11:01:37"
+    },
+    {
+        "id": 127,
+        "district_id": 13,
+        "municipal_name": "Jantedhunga ",
+        "created_at": "2019-01-06 11:01:54",
+        "updated_at": "2019-01-06 11:01:54"
+    },
+    {
+        "id": 128,
+        "district_id": 13,
+        "municipal_name": "Khotehang",
+        "created_at": "2019-01-06 11:03:56",
+        "updated_at": "2019-01-06 11:03:56"
+    },
+    {
+        "id": 129,
+        "district_id": 13,
+        "municipal_name": "Kepilasgadhi",
+        "created_at": "2019-01-06 11:04:11",
+        "updated_at": "2019-01-06 11:04:11"
+    },
+    {
+        "id": 130,
+        "district_id": 13,
+        "municipal_name": "Diprung",
+        "created_at": "2019-01-06 11:04:28",
+        "updated_at": "2019-01-06 11:04:28"
+    },
+    {
+        "id": 131,
+        "district_id": 13,
+        "municipal_name": "Sakela",
+        "created_at": "2019-01-06 11:04:43",
+        "updated_at": "2019-01-06 11:04:43"
+    },
+    {
+        "id": 132,
+        "district_id": 13,
+        "municipal_name": "Barahpokhari",
+        "created_at": "2019-01-06 11:05:00",
+        "updated_at": "2019-01-06 11:05:00"
+    },
+    {
+        "id": 133,
+        "district_id": 14,
+        "municipal_name": "Katari Municipality",
+        "created_at": "2019-01-06 11:05:43",
+        "updated_at": "2019-01-06 11:05:43"
+    },
+    {
+        "id": 134,
+        "district_id": 14,
+        "municipal_name": "ChaudandiGadhi Municipality",
+        "created_at": "2019-01-06 11:06:00",
+        "updated_at": "2019-01-06 11:06:00"
+    },
+    {
+        "id": 135,
+        "district_id": 14,
+        "municipal_name": "Triyuga Municipality",
+        "created_at": "2019-01-06 11:06:14",
+        "updated_at": "2019-01-06 11:06:14"
+    },
+    {
+        "id": 136,
+        "district_id": 14,
+        "municipal_name": "Belaka Municipality",
+        "created_at": "2019-01-06 11:06:28",
+        "updated_at": "2019-01-06 11:06:28"
+    },
+    {
+        "id": 137,
+        "district_id": 14,
+        "municipal_name": "Udayapur Gadhi",
+        "created_at": "2019-01-06 11:06:42",
+        "updated_at": "2019-01-06 11:06:42"
+    },
+    {
+        "id": 138,
+        "district_id": 14,
+        "municipal_name": "Tapli",
+        "created_at": "2019-01-06 11:07:36",
+        "updated_at": "2019-01-06 11:07:36"
+    },
+    {
+        "id": 139,
+        "district_id": 14,
+        "municipal_name": "Rautamai",
+        "created_at": "2019-01-06 11:07:51",
+        "updated_at": "2019-01-06 11:07:51"
+    },
+    {
+        "id": 140,
+        "district_id": 14,
+        "municipal_name": "Limchungbung",
+        "created_at": "2019-01-06 11:08:05",
+        "updated_at": "2019-01-06 11:08:05"
+    },
+    {
+        "id": 141,
+        "district_id": 15,
+        "municipal_name": "Rajbiraj Municipality",
+        "created_at": "2019-01-06 11:08:28",
+        "updated_at": "2019-01-06 11:08:28"
+    },
+    {
+        "id": 142,
+        "district_id": 15,
+        "municipal_name": "Kanchanrup Municipality",
+        "created_at": "2019-01-06 11:08:42",
+        "updated_at": "2019-01-06 11:08:42"
+    },
+    {
+        "id": 143,
+        "district_id": 15,
+        "municipal_name": "Dakneshwori Municipality",
+        "created_at": "2019-01-06 11:08:59",
+        "updated_at": "2019-01-06 11:08:59"
+    },
+    {
+        "id": 144,
+        "district_id": 15,
+        "municipal_name": "BodeBarsain Municipality",
+        "created_at": "2019-01-06 11:10:36",
+        "updated_at": "2019-01-06 11:10:36"
+    },
+    {
+        "id": 145,
+        "district_id": 15,
+        "municipal_name": "Khadak Municipality",
+        "created_at": "2019-01-06 11:11:08",
+        "updated_at": "2019-01-06 11:11:08"
+    },
+    {
+        "id": 146,
+        "district_id": 15,
+        "municipal_name": "Shambhunath Municipality",
+        "created_at": "2019-01-06 11:11:26",
+        "updated_at": "2019-01-06 11:11:26"
+    },
+    {
+        "id": 147,
+        "district_id": 15,
+        "municipal_name": "Surunga Municipality",
+        "created_at": "2019-01-06 11:11:46",
+        "updated_at": "2019-01-06 11:11:46"
+    },
+    {
+        "id": 148,
+        "district_id": 15,
+        "municipal_name": "HanumanNagar Kankalini",
+        "created_at": "2019-01-06 11:12:02",
+        "updated_at": "2019-01-06 11:12:02"
+    },
+    {
+        "id": 149,
+        "district_id": 15,
+        "municipal_name": "Krishna Sawaran",
+        "created_at": "2019-01-06 11:12:17",
+        "updated_at": "2019-01-06 11:12:17"
+    },
+    {
+        "id": 150,
+        "district_id": 15,
+        "municipal_name": "Chhinnamasta",
+        "created_at": "2019-01-06 11:12:31",
+        "updated_at": "2019-01-06 11:12:31"
+    },
+    {
+        "id": 151,
+        "district_id": 15,
+        "municipal_name": "Mahadeva",
+        "created_at": "2019-01-06 11:12:43",
+        "updated_at": "2019-01-06 11:12:43"
+    },
+    {
+        "id": 152,
+        "district_id": 15,
+        "municipal_name": "Saptkoshi",
+        "created_at": "2019-01-06 11:23:41",
+        "updated_at": "2019-01-06 11:23:41"
+    },
+    {
+        "id": 153,
+        "district_id": 15,
+        "municipal_name": "Tirhut",
+        "created_at": "2019-01-06 11:24:01",
+        "updated_at": "2019-01-06 11:24:01"
+    },
+    {
+        "id": 154,
+        "district_id": 15,
+        "municipal_name": "Tilathi Koiladi",
+        "created_at": "2019-01-06 11:24:15",
+        "updated_at": "2019-01-06 11:24:15"
+    },
+    {
+        "id": 155,
+        "district_id": 15,
+        "municipal_name": "Rupani",
+        "created_at": "2019-01-06 11:24:56",
+        "updated_at": "2019-01-06 11:24:56"
+    },
+    {
+        "id": 156,
+        "district_id": 15,
+        "municipal_name": "Belhi Chapani",
+        "created_at": "2019-01-06 11:25:11",
+        "updated_at": "2019-01-06 11:25:11"
+    },
+    {
+        "id": 157,
+        "district_id": 15,
+        "municipal_name": "Bishnupura",
+        "created_at": "2019-01-06 11:25:39",
+        "updated_at": "2019-01-06 11:25:39"
+    },
+    {
+        "id": 158,
+        "district_id": 16,
+        "municipal_name": "Lahan Municipality",
+        "created_at": "2019-01-06 11:26:02",
+        "updated_at": "2019-01-06 11:26:02"
+    },
+    {
+        "id": 159,
+        "district_id": 16,
+        "municipal_name": "DhanagadhiMai Municipality",
+        "created_at": "2019-01-06 11:26:17",
+        "updated_at": "2019-01-06 11:26:17"
+    },
+    {
+        "id": 160,
+        "district_id": 16,
+        "municipal_name": "Siraha Municipality",
+        "created_at": "2019-01-06 11:26:30",
+        "updated_at": "2019-01-06 11:26:30"
+    },
+    {
+        "id": 161,
+        "district_id": 16,
+        "municipal_name": "GolBazaar Municipality",
+        "created_at": "2019-01-06 11:26:45",
+        "updated_at": "2019-01-06 11:26:45"
+    },
+    {
+        "id": 162,
+        "district_id": 16,
+        "municipal_name": "Mirchaiya Municipality",
+        "created_at": "2019-01-06 11:26:59",
+        "updated_at": "2019-01-06 11:26:59"
+    },
+    {
+        "id": 163,
+        "district_id": 16,
+        "municipal_name": "Kalyanpur Municipality",
+        "created_at": "2019-01-06 11:27:42",
+        "updated_at": "2019-01-06 11:27:42"
+    },
+    {
+        "id": 164,
+        "district_id": 16,
+        "municipal_name": "Bhagawanpur",
+        "created_at": "2019-01-06 11:27:57",
+        "updated_at": "2019-01-06 11:27:57"
+    },
+    {
+        "id": 165,
+        "district_id": 16,
+        "municipal_name": "Aaurahi",
+        "created_at": "2019-01-06 11:28:11",
+        "updated_at": "2019-01-06 11:28:11"
+    },
+    {
+        "id": 166,
+        "district_id": 16,
+        "municipal_name": "Bishnupur",
+        "created_at": "2019-01-06 11:28:27",
+        "updated_at": "2019-01-06 11:28:27"
+    },
+    {
+        "id": 167,
+        "district_id": 16,
+        "municipal_name": "Sukhipur",
+        "created_at": "2019-01-06 11:28:43",
+        "updated_at": "2019-01-06 11:28:43"
+    },
+    {
+        "id": 168,
+        "district_id": 16,
+        "municipal_name": "Karjanha",
+        "created_at": "2019-01-06 11:28:56",
+        "updated_at": "2019-01-06 11:28:56"
+    },
+    {
+        "id": 169,
+        "district_id": 16,
+        "municipal_name": "Bariyarpatti",
+        "created_at": "2019-01-06 11:29:07",
+        "updated_at": "2019-01-06 11:29:07"
+    },
+    {
+        "id": 170,
+        "district_id": 16,
+        "municipal_name": "Laxmipur Patari",
+        "created_at": "2019-01-06 11:29:19",
+        "updated_at": "2019-01-06 11:29:19"
+    },
+    {
+        "id": 171,
+        "district_id": 16,
+        "municipal_name": "Naraha",
+        "created_at": "2019-01-06 11:29:30",
+        "updated_at": "2019-01-06 11:29:30"
+    },
+    {
+        "id": 172,
+        "district_id": 16,
+        "municipal_name": "Sakhuwanankarkatt",
+        "created_at": "2019-01-06 11:29:43",
+        "updated_at": "2019-01-06 11:29:43"
+    },
+    {
+        "id": 173,
+        "district_id": 16,
+        "municipal_name": "Arnama",
+        "created_at": "2019-01-06 11:30:00",
+        "updated_at": "2019-01-06 11:30:00"
+    },
+    {
+        "id": 174,
+        "district_id": 16,
+        "municipal_name": "Nawarajpur",
+        "created_at": "2019-01-06 11:30:13",
+        "updated_at": "2019-01-06 11:30:13"
+    },
+    {
+        "id": 175,
+        "district_id": 17,
+        "municipal_name": "Janakpur Sub-Metropolitan",
+        "created_at": "2019-01-06 11:31:31",
+        "updated_at": "2019-01-06 11:31:31"
+    },
+    {
+        "id": 176,
+        "district_id": 17,
+        "municipal_name": "Chhireshwarnath Municipality",
+        "created_at": "2019-01-06 11:31:47",
+        "updated_at": "2019-01-06 11:31:47"
+    },
+    {
+        "id": 177,
+        "district_id": 17,
+        "municipal_name": "Ganeshman Charnath Municipality",
+        "created_at": "2019-01-06 11:31:59",
+        "updated_at": "2019-01-06 11:31:59"
+    },
+    {
+        "id": 178,
+        "district_id": 17,
+        "municipal_name": "Dhanusadham Municipality",
+        "created_at": "2019-01-06 11:32:12",
+        "updated_at": "2019-01-06 11:32:12"
+    },
+    {
+        "id": 179,
+        "district_id": 17,
+        "municipal_name": "Nagaraen Municipality",
+        "created_at": "2019-01-06 11:32:28",
+        "updated_at": "2019-01-06 11:32:28"
+    },
+    {
+        "id": 180,
+        "district_id": 17,
+        "municipal_name": "Bideh Municipality",
+        "created_at": "2019-01-06 11:32:42",
+        "updated_at": "2019-01-06 11:32:42"
+    },
+    {
+        "id": 181,
+        "district_id": 17,
+        "municipal_name": "Mithila Municipality",
+        "created_at": "2019-01-06 11:32:55",
+        "updated_at": "2019-01-06 11:32:55"
+    },
+    {
+        "id": 182,
+        "district_id": 17,
+        "municipal_name": "Shahid Nagar Municipality",
+        "created_at": "2019-01-06 11:33:09",
+        "updated_at": "2019-01-06 11:33:09"
+    },
+    {
+        "id": 183,
+        "district_id": 17,
+        "municipal_name": "Sabaila Municipality",
+        "created_at": "2019-01-06 11:33:25",
+        "updated_at": "2019-01-06 11:33:25"
+    },
+    {
+        "id": 184,
+        "district_id": 17,
+        "municipal_name": "Kamala Siddidatri",
+        "created_at": "2019-01-06 11:33:58",
+        "updated_at": "2019-01-06 11:33:58"
+    },
+    {
+        "id": 185,
+        "district_id": 17,
+        "municipal_name": "Janak Nandini",
+        "created_at": "2019-01-06 11:34:14",
+        "updated_at": "2019-01-06 11:34:14"
+    },
+    {
+        "id": 186,
+        "district_id": 17,
+        "municipal_name": "Bateshwor",
+        "created_at": "2019-01-06 11:34:50",
+        "updated_at": "2019-01-06 11:34:50"
+    },
+    {
+        "id": 187,
+        "district_id": 17,
+        "municipal_name": "Mithila Bihari",
+        "created_at": "2019-01-06 11:35:04",
+        "updated_at": "2019-01-06 11:35:04"
+    },
+    {
+        "id": 188,
+        "district_id": 17,
+        "municipal_name": "Mukhiyapatti Musaharmiya",
+        "created_at": "2019-01-06 11:35:18",
+        "updated_at": "2019-01-06 11:35:18"
+    },
+    {
+        "id": 189,
+        "district_id": 17,
+        "municipal_name": "Laxminiya",
+        "created_at": "2019-01-06 11:35:28",
+        "updated_at": "2019-01-06 11:35:28"
+    },
+    {
+        "id": 190,
+        "district_id": 17,
+        "municipal_name": "Hanspur",
+        "created_at": "2019-01-06 11:35:41",
+        "updated_at": "2019-01-06 11:35:41"
+    },
+    {
+        "id": 191,
+        "district_id": 17,
+        "municipal_name": "Aaurahi",
+        "created_at": "2019-01-06 11:35:55",
+        "updated_at": "2019-01-06 11:35:55"
+    },
+    {
+        "id": 192,
+        "district_id": 18,
+        "municipal_name": "Jaleshwor Municipality",
+        "created_at": "2019-01-06 11:40:09",
+        "updated_at": "2019-01-06 11:40:09"
+    },
+    {
+        "id": 193,
+        "district_id": 18,
+        "municipal_name": "Bardibas Municipality",
+        "created_at": "2019-01-06 11:40:26",
+        "updated_at": "2019-01-06 11:40:26"
+    },
+    {
+        "id": 194,
+        "district_id": 18,
+        "municipal_name": "Gaushala Municipality",
+        "created_at": "2019-01-06 11:40:41",
+        "updated_at": "2019-01-06 11:40:41"
+    },
+    {
+        "id": 195,
+        "district_id": 18,
+        "municipal_name": "Ekadara",
+        "created_at": "2019-01-06 11:40:53",
+        "updated_at": "2019-01-06 11:40:53"
+    },
+    {
+        "id": 196,
+        "district_id": 18,
+        "municipal_name": "Sonama",
+        "created_at": "2019-01-06 11:41:08",
+        "updated_at": "2019-01-06 11:41:08"
+    },
+    {
+        "id": 197,
+        "district_id": 18,
+        "municipal_name": "Samsi",
+        "created_at": "2019-01-06 11:41:23",
+        "updated_at": "2019-01-06 11:41:23"
+    },
+    {
+        "id": 198,
+        "district_id": 18,
+        "municipal_name": "Loharpatti",
+        "created_at": "2019-01-06 11:41:38",
+        "updated_at": "2019-01-06 11:41:38"
+    },
+    {
+        "id": 199,
+        "district_id": 18,
+        "municipal_name": "RamGopalpur",
+        "created_at": "2019-01-06 11:41:51",
+        "updated_at": "2019-01-06 11:41:51"
+    },
+    {
+        "id": 200,
+        "district_id": 18,
+        "municipal_name": "Mahottari",
+        "created_at": "2019-01-06 11:42:03",
+        "updated_at": "2019-01-06 11:42:03"
+    },
+    {
+        "id": 201,
+        "district_id": 18,
+        "municipal_name": "Manara",
+        "created_at": "2019-01-06 11:42:15",
+        "updated_at": "2019-01-06 11:42:15"
+    },
+    {
+        "id": 202,
+        "district_id": 18,
+        "municipal_name": "Matihani",
+        "created_at": "2019-01-06 11:42:54",
+        "updated_at": "2019-01-06 11:42:54"
+    },
+    {
+        "id": 203,
+        "district_id": 18,
+        "municipal_name": "Bhangaha",
+        "created_at": "2019-01-06 11:43:07",
+        "updated_at": "2019-01-06 11:43:07"
+    },
+    {
+        "id": 204,
+        "district_id": 18,
+        "municipal_name": "Balawa",
+        "created_at": "2019-01-06 11:43:28",
+        "updated_at": "2019-01-06 11:43:28"
+    },
+    {
+        "id": 205,
+        "district_id": 18,
+        "municipal_name": "Pipara",
+        "created_at": "2019-01-06 11:43:36",
+        "updated_at": "2019-01-06 11:43:36"
+    },
+    {
+        "id": 206,
+        "district_id": 18,
+        "municipal_name": "Aaurahi",
+        "created_at": "2019-01-06 11:44:20",
+        "updated_at": "2019-01-06 11:44:20"
+    },
+    {
+        "id": 207,
+        "district_id": 19,
+        "municipal_name": "Ishworpur Municipality",
+        "created_at": "2019-01-06 11:44:43",
+        "updated_at": "2019-01-06 11:44:43"
+    },
+    {
+        "id": 213,
+        "district_id": 19,
+        "municipal_name": "Malangawa Municipality",
+        "created_at": "2019-01-06 11:50:31",
+        "updated_at": "2019-01-06 11:50:31"
+    },
+    {
+        "id": 214,
+        "district_id": 19,
+        "municipal_name": "Lalbandi Municipality",
+        "created_at": "2019-01-06 11:50:51",
+        "updated_at": "2019-01-06 11:50:51"
+    },
+    {
+        "id": 215,
+        "district_id": 19,
+        "municipal_name": "Haripur Municipality",
+        "created_at": "2019-01-06 11:51:26",
+        "updated_at": "2019-01-06 11:51:26"
+    },
+    {
+        "id": 216,
+        "district_id": 19,
+        "municipal_name": "Haripurwa Municipality",
+        "created_at": "2019-01-06 11:51:41",
+        "updated_at": "2019-01-06 11:51:41"
+    },
+    {
+        "id": 217,
+        "district_id": 19,
+        "municipal_name": "Hariwan Municipality",
+        "created_at": "2019-01-06 11:52:00",
+        "updated_at": "2019-01-06 11:52:00"
+    },
+    {
+        "id": 218,
+        "district_id": 19,
+        "municipal_name": "Barahathawa Municipality",
+        "created_at": "2019-01-06 11:53:24",
+        "updated_at": "2019-01-06 11:53:24"
+    },
+    {
+        "id": 219,
+        "district_id": 19,
+        "municipal_name": "Balara Municipality",
+        "created_at": "2019-01-06 11:53:41",
+        "updated_at": "2019-01-06 11:53:41"
+    },
+    {
+        "id": 220,
+        "district_id": 19,
+        "municipal_name": "Godaita Municipality",
+        "created_at": "2019-01-06 11:53:56",
+        "updated_at": "2019-01-06 11:53:56"
+    },
+    {
+        "id": 221,
+        "district_id": 19,
+        "municipal_name": "Bagamati Municipality",
+        "created_at": "2019-01-06 11:54:22",
+        "updated_at": "2019-01-06 11:54:22"
+    },
+    {
+        "id": 222,
+        "district_id": 19,
+        "municipal_name": "Kabilasi",
+        "created_at": "2019-01-06 11:54:48",
+        "updated_at": "2019-01-06 11:54:48"
+    },
+    {
+        "id": 223,
+        "district_id": 19,
+        "municipal_name": "Chakraghatta",
+        "created_at": "2019-01-06 11:55:05",
+        "updated_at": "2019-01-06 11:55:05"
+    },
+    {
+        "id": 224,
+        "district_id": 19,
+        "municipal_name": "Chandra Nagar",
+        "created_at": "2019-01-06 11:55:18",
+        "updated_at": "2019-01-06 11:55:18"
+    },
+    {
+        "id": 225,
+        "district_id": 19,
+        "municipal_name": "DhanaKoul",
+        "created_at": "2019-01-06 11:55:32",
+        "updated_at": "2019-01-06 11:55:32"
+    },
+    {
+        "id": 226,
+        "district_id": 19,
+        "municipal_name": "Bramhapuri",
+        "created_at": "2019-01-06 11:55:46",
+        "updated_at": "2019-01-06 11:55:46"
+    },
+    {
+        "id": 227,
+        "district_id": 19,
+        "municipal_name": "Ram Nagar",
+        "created_at": "2019-01-06 11:56:01",
+        "updated_at": "2019-01-06 11:56:01"
+    },
+    {
+        "id": 228,
+        "district_id": 19,
+        "municipal_name": "Bishnu",
+        "created_at": "2019-01-06 11:56:24",
+        "updated_at": "2019-01-06 11:56:24"
+    },
+    {
+        "id": 229,
+        "district_id": 20,
+        "municipal_name": "Chandrapur Municipality",
+        "created_at": "2019-01-06 11:57:16",
+        "updated_at": "2019-01-06 11:57:16"
+    },
+    {
+        "id": 230,
+        "district_id": 20,
+        "municipal_name": "Garuda Municipality",
+        "created_at": "2019-01-06 11:57:31",
+        "updated_at": "2019-01-06 11:57:31"
+    },
+    {
+        "id": 231,
+        "district_id": 20,
+        "municipal_name": "Gaur Municipality",
+        "created_at": "2019-01-06 11:57:49",
+        "updated_at": "2019-01-06 11:57:49"
+    },
+    {
+        "id": 232,
+        "district_id": 20,
+        "municipal_name": "BoudhiMai",
+        "created_at": "2019-01-06 11:58:06",
+        "updated_at": "2019-01-06 11:58:06"
+    },
+    {
+        "id": 233,
+        "district_id": 20,
+        "municipal_name": "Brindaban",
+        "created_at": "2019-01-06 11:58:27",
+        "updated_at": "2019-01-06 11:58:27"
+    },
+    {
+        "id": 234,
+        "district_id": 20,
+        "municipal_name": "Devahi Gonahi",
+        "created_at": "2019-01-06 11:58:36",
+        "updated_at": "2019-01-06 11:58:36"
+    },
+    {
+        "id": 235,
+        "district_id": 20,
+        "municipal_name": "Durga Bhagawati",
+        "created_at": "2019-01-06 11:58:58",
+        "updated_at": "2019-01-06 11:58:58"
+    },
+    {
+        "id": 236,
+        "district_id": 20,
+        "municipal_name": "GadhiMai",
+        "created_at": "2019-01-06 11:59:07",
+        "updated_at": "2019-01-06 11:59:07"
+    },
+    {
+        "id": 237,
+        "district_id": 20,
+        "municipal_name": "Gujara",
+        "created_at": "2019-01-06 11:59:29",
+        "updated_at": "2019-01-06 11:59:29"
+    },
+    {
+        "id": 238,
+        "district_id": 20,
+        "municipal_name": "Katahariya",
+        "created_at": "2019-01-06 11:59:42",
+        "updated_at": "2019-01-06 11:59:42"
+    },
+    {
+        "id": 239,
+        "district_id": 20,
+        "municipal_name": "Madhav Narayan",
+        "created_at": "2019-01-06 11:59:57",
+        "updated_at": "2019-01-06 11:59:57"
+    },
+    {
+        "id": 240,
+        "district_id": 20,
+        "municipal_name": "Moulapur",
+        "created_at": "2019-01-06 12:00:14",
+        "updated_at": "2019-01-06 12:00:14"
+    },
+    {
+        "id": 241,
+        "district_id": 20,
+        "municipal_name": "Phatuwa Bijayapur",
+        "created_at": "2019-01-06 12:00:30",
+        "updated_at": "2019-01-06 12:00:30"
+    },
+    {
+        "id": 242,
+        "district_id": 20,
+        "municipal_name": "IshNath",
+        "created_at": "2019-01-06 12:00:44",
+        "updated_at": "2019-01-06 12:00:44"
+    },
+    {
+        "id": 243,
+        "district_id": 20,
+        "municipal_name": "Paroha",
+        "created_at": "2019-01-06 12:00:57",
+        "updated_at": "2019-01-06 12:00:57"
+    },
+    {
+        "id": 244,
+        "district_id": 20,
+        "municipal_name": "Rajpur",
+        "created_at": "2019-01-06 12:01:10",
+        "updated_at": "2019-01-06 12:01:10"
+    },
+    {
+        "id": 245,
+        "district_id": 21,
+        "municipal_name": "Kalaiya Sub-Metrpolish",
+        "created_at": "2019-01-06 12:01:38",
+        "updated_at": "2019-01-06 12:01:38"
+    },
+    {
+        "id": 246,
+        "district_id": 21,
+        "municipal_name": "Jitpur Simara Sub-Metrpolish",
+        "created_at": "2019-01-06 12:03:43",
+        "updated_at": "2019-01-06 12:03:43"
+    },
+    {
+        "id": 247,
+        "district_id": 21,
+        "municipal_name": "Kolhabi Municipality",
+        "created_at": "2019-01-06 12:04:04",
+        "updated_at": "2019-01-06 12:04:04"
+    },
+    {
+        "id": 248,
+        "district_id": 21,
+        "municipal_name": "Nijgadh Municipality",
+        "created_at": "2019-01-06 12:04:21",
+        "updated_at": "2019-01-06 12:04:21"
+    },
+    {
+        "id": 249,
+        "district_id": 21,
+        "municipal_name": "Maha Gahdimai Municipality",
+        "created_at": "2019-01-06 12:04:44",
+        "updated_at": "2019-01-06 12:04:44"
+    },
+    {
+        "id": 250,
+        "district_id": 21,
+        "municipal_name": "Simraun Gadh Municipality",
+        "created_at": "2019-01-06 12:05:12",
+        "updated_at": "2019-01-06 12:05:12"
+    },
+    {
+        "id": 251,
+        "district_id": 21,
+        "municipal_name": "Adarsha Kotwal",
+        "created_at": "2019-01-06 12:06:08",
+        "updated_at": "2019-01-06 12:06:08"
+    },
+    {
+        "id": 252,
+        "district_id": 21,
+        "municipal_name": "Karaiya Mai",
+        "created_at": "2019-01-06 12:06:29",
+        "updated_at": "2019-01-06 12:06:29"
+    },
+    {
+        "id": 253,
+        "district_id": 21,
+        "municipal_name": "Devtaal",
+        "created_at": "2019-01-06 12:06:46",
+        "updated_at": "2019-01-06 12:06:46"
+    },
+    {
+        "id": 254,
+        "district_id": 21,
+        "municipal_name": "PachaRouta",
+        "created_at": "2019-01-06 12:07:02",
+        "updated_at": "2019-01-06 12:07:02"
+    },
+    {
+        "id": 255,
+        "district_id": 21,
+        "municipal_name": "Parawanipur",
+        "created_at": "2019-01-06 12:07:44",
+        "updated_at": "2019-01-06 12:07:44"
+    },
+    {
+        "id": 256,
+        "district_id": 21,
+        "municipal_name": "Prasouni",
+        "created_at": "2019-01-06 12:08:01",
+        "updated_at": "2019-01-06 12:08:01"
+    },
+    {
+        "id": 257,
+        "district_id": 21,
+        "municipal_name": "Pheta",
+        "created_at": "2019-01-06 12:08:23",
+        "updated_at": "2019-01-06 12:08:23"
+    },
+    {
+        "id": 258,
+        "district_id": 21,
+        "municipal_name": "Bara Gadhi",
+        "created_at": "2019-01-06 12:08:40",
+        "updated_at": "2019-01-06 12:08:40"
+    },
+    {
+        "id": 259,
+        "district_id": 21,
+        "municipal_name": "Subarna",
+        "created_at": "2019-01-06 12:08:56",
+        "updated_at": "2019-01-06 12:08:56"
+    },
+    {
+        "id": 260,
+        "district_id": 22,
+        "municipal_name": "Birgunj Sub-Metropolitan",
+        "created_at": "2019-01-06 12:10:36",
+        "updated_at": "2019-01-06 12:10:36"
+    },
+    {
+        "id": 261,
+        "district_id": 22,
+        "municipal_name": "Pokhariya Municipality",
+        "created_at": "2019-01-06 12:11:03",
+        "updated_at": "2019-01-06 12:11:03"
+    },
+    {
+        "id": 262,
+        "district_id": 22,
+        "municipal_name": "Subarnapur",
+        "created_at": "2019-01-06 12:11:27",
+        "updated_at": "2019-01-06 12:11:27"
+    },
+    {
+        "id": 263,
+        "district_id": 22,
+        "municipal_name": "Jagarnathapur",
+        "created_at": "2019-01-06 12:12:18",
+        "updated_at": "2019-01-06 12:12:18"
+    },
+    {
+        "id": 264,
+        "district_id": 22,
+        "municipal_name": "Dhobini",
+        "created_at": "2019-01-06 12:13:03",
+        "updated_at": "2019-01-06 12:13:03"
+    },
+    {
+        "id": 265,
+        "district_id": 22,
+        "municipal_name": "Chhipahar Mai",
+        "created_at": "2019-01-06 12:13:29",
+        "updated_at": "2019-01-06 12:13:29"
+    },
+    {
+        "id": 266,
+        "district_id": 22,
+        "municipal_name": "Pakaha Mainpur",
+        "created_at": "2019-01-06 12:14:37",
+        "updated_at": "2019-01-06 12:14:37"
+    },
+    {
+        "id": 267,
+        "district_id": 22,
+        "municipal_name": "Bindabasini",
+        "created_at": "2019-01-06 12:14:59",
+        "updated_at": "2019-01-06 12:14:59"
+    },
+    {
+        "id": 268,
+        "district_id": 22,
+        "municipal_name": "Bahudar Mai",
+        "created_at": "2019-01-06 12:15:34",
+        "updated_at": "2019-01-06 12:15:34"
+    },
+    {
+        "id": 269,
+        "district_id": 22,
+        "municipal_name": "Belawa",
+        "created_at": "2019-01-06 12:15:49",
+        "updated_at": "2019-01-06 12:15:49"
+    },
+    {
+        "id": 270,
+        "district_id": 22,
+        "municipal_name": "Parsa Gadhi",
+        "created_at": "2019-01-06 12:16:14",
+        "updated_at": "2019-01-06 12:16:14"
+    },
+    {
+        "id": 271,
+        "district_id": 22,
+        "municipal_name": "Sakhuwa Prasouni",
+        "created_at": "2019-01-06 12:16:52",
+        "updated_at": "2019-01-06 12:16:52"
+    },
+    {
+        "id": 272,
+        "district_id": 22,
+        "municipal_name": "Paterwa Sugauli",
+        "created_at": "2019-01-06 12:17:08",
+        "updated_at": "2019-01-06 12:17:08"
+    },
+    {
+        "id": 273,
+        "district_id": 23,
+        "municipal_name": "Kamalamai Municipality",
+        "created_at": "2019-01-06 12:17:30",
+        "updated_at": "2019-01-06 12:17:30"
+    },
+    {
+        "id": 274,
+        "district_id": 23,
+        "municipal_name": "Dudhauli Municipality",
+        "created_at": "2019-01-06 12:17:45",
+        "updated_at": "2019-01-06 12:17:45"
+    },
+    {
+        "id": 275,
+        "district_id": 23,
+        "municipal_name": "Golanjor",
+        "created_at": "2019-01-06 12:18:05",
+        "updated_at": "2019-01-06 12:18:05"
+    },
+    {
+        "id": 276,
+        "district_id": 23,
+        "municipal_name": "Ghyanglekh",
+        "created_at": "2019-01-06 12:18:24",
+        "updated_at": "2019-01-06 12:18:24"
+    },
+    {
+        "id": 277,
+        "district_id": 23,
+        "municipal_name": "Teen Patan",
+        "created_at": "2019-01-06 12:18:49",
+        "updated_at": "2019-01-06 12:18:49"
+    },
+    {
+        "id": 278,
+        "district_id": 23,
+        "municipal_name": "Phikkal",
+        "created_at": "2019-01-06 12:19:07",
+        "updated_at": "2019-01-06 12:19:07"
+    },
+    {
+        "id": 279,
+        "district_id": 23,
+        "municipal_name": "Marin",
+        "created_at": "2019-01-06 12:19:25",
+        "updated_at": "2019-01-06 12:19:25"
+    },
+    {
+        "id": 280,
+        "district_id": 23,
+        "municipal_name": "Sunkoshi",
+        "created_at": "2019-01-06 12:19:39",
+        "updated_at": "2019-01-06 12:19:39"
+    },
+    {
+        "id": 281,
+        "district_id": 23,
+        "municipal_name": "Hariharpur Gadhi",
+        "created_at": "2019-01-06 12:19:55",
+        "updated_at": "2019-01-06 12:19:55"
+    },
+    {
+        "id": 282,
+        "district_id": 24,
+        "municipal_name": "Manthali Municipality",
+        "created_at": "2019-01-06 12:21:26",
+        "updated_at": "2019-01-06 12:21:26"
+    },
+    {
+        "id": 283,
+        "district_id": 24,
+        "municipal_name": "Ramechhap Municipality",
+        "created_at": "2019-01-06 12:21:45",
+        "updated_at": "2019-01-06 12:21:45"
+    },
+    {
+        "id": 284,
+        "district_id": 24,
+        "municipal_name": "Umakunda",
+        "created_at": "2019-01-06 12:22:08",
+        "updated_at": "2019-01-06 12:22:08"
+    },
+    {
+        "id": 285,
+        "district_id": 24,
+        "municipal_name": "KhandaDevi",
+        "created_at": "2019-01-06 12:22:28",
+        "updated_at": "2019-01-06 12:22:28"
+    },
+    {
+        "id": 286,
+        "district_id": 24,
+        "municipal_name": "Gokul Ganga",
+        "created_at": "2019-01-06 12:22:47",
+        "updated_at": "2019-01-06 12:22:47"
+    },
+    {
+        "id": 287,
+        "district_id": 24,
+        "municipal_name": "Doramba",
+        "created_at": "2019-01-06 12:23:08",
+        "updated_at": "2019-01-06 12:23:08"
+    },
+    {
+        "id": 288,
+        "district_id": 24,
+        "municipal_name": "Likhu",
+        "created_at": "2019-01-06 12:23:26",
+        "updated_at": "2019-01-06 12:23:26"
+    },
+    {
+        "id": 289,
+        "district_id": 24,
+        "municipal_name": "Sunapati",
+        "created_at": "2019-01-06 12:23:44",
+        "updated_at": "2019-01-06 12:23:44"
+    },
+    {
+        "id": 290,
+        "district_id": 25,
+        "municipal_name": "Jiri Municipality",
+        "created_at": "2019-01-06 12:24:33",
+        "updated_at": "2019-01-06 12:24:33"
+    },
+    {
+        "id": 291,
+        "district_id": 25,
+        "municipal_name": "Bhimeshwor Muncipality",
+        "created_at": "2019-01-06 12:25:32",
+        "updated_at": "2019-01-06 12:25:32"
+    },
+    {
+        "id": 292,
+        "district_id": 25,
+        "municipal_name": "Kalinchok",
+        "created_at": "2019-01-06 12:25:54",
+        "updated_at": "2019-01-06 12:25:54"
+    },
+    {
+        "id": 293,
+        "district_id": 25,
+        "municipal_name": "Gauri Shankar",
+        "created_at": "2019-01-06 12:26:10",
+        "updated_at": "2019-01-06 12:26:10"
+    },
+    {
+        "id": 294,
+        "district_id": 25,
+        "municipal_name": "Tamakoshi",
+        "created_at": "2019-01-06 12:26:25",
+        "updated_at": "2019-01-06 12:26:25"
+    },
+    {
+        "id": 295,
+        "district_id": 25,
+        "municipal_name": "Melung",
+        "created_at": "2019-01-06 12:26:39",
+        "updated_at": "2019-01-06 12:26:39"
+    },
+    {
+        "id": 296,
+        "district_id": 25,
+        "municipal_name": "Bigu",
+        "created_at": "2019-01-06 12:26:54",
+        "updated_at": "2019-01-06 12:26:54"
+    },
+    {
+        "id": 298,
+        "district_id": 25,
+        "municipal_name": "Baiteshwor",
+        "created_at": "2019-01-06 12:27:48",
+        "updated_at": "2019-01-06 12:27:48"
+    },
+    {
+        "id": 299,
+        "district_id": 25,
+        "municipal_name": "Shailung",
+        "created_at": "2019-01-06 12:28:21",
+        "updated_at": "2019-01-06 12:28:21"
+    },
+    {
+        "id": 300,
+        "district_id": 26,
+        "municipal_name": "Chautara Sangachokgadhi  Municipality",
+        "created_at": "2019-01-06 12:28:44",
+        "updated_at": "2019-01-06 12:28:44"
+    },
+    {
+        "id": 301,
+        "district_id": 26,
+        "municipal_name": "Barhabise Municipality",
+        "created_at": "2019-01-06 12:29:04",
+        "updated_at": "2019-01-06 12:29:04"
+    },
+    {
+        "id": 302,
+        "district_id": 26,
+        "municipal_name": "Melamchi Municipality",
+        "created_at": "2019-01-06 12:29:26",
+        "updated_at": "2019-01-06 12:29:26"
+    },
+    {
+        "id": 303,
+        "district_id": 26,
+        "municipal_name": "Indrawati",
+        "created_at": "2019-01-06 12:29:44",
+        "updated_at": "2019-01-06 12:29:44"
+    },
+    {
+        "id": 304,
+        "district_id": 26,
+        "municipal_name": "Jugal",
+        "created_at": "2019-01-06 12:30:02",
+        "updated_at": "2019-01-06 12:30:02"
+    },
+    {
+        "id": 305,
+        "district_id": 26,
+        "municipal_name": "PanchaPokhari",
+        "created_at": "2019-01-06 12:30:20",
+        "updated_at": "2019-01-06 12:30:20"
+    },
+    {
+        "id": 306,
+        "district_id": 26,
+        "municipal_name": "Balephi",
+        "created_at": "2019-01-06 12:30:36",
+        "updated_at": "2019-01-06 12:30:36"
+    },
+    {
+        "id": 307,
+        "district_id": 26,
+        "municipal_name": "Bhotekoshi",
+        "created_at": "2019-01-06 12:31:01",
+        "updated_at": "2019-01-06 12:31:01"
+    },
+    {
+        "id": 308,
+        "district_id": 26,
+        "municipal_name": "Lishankhu Pakhar",
+        "created_at": "2019-01-06 12:31:18",
+        "updated_at": "2019-01-06 12:31:18"
+    },
+    {
+        "id": 309,
+        "district_id": 26,
+        "municipal_name": "Sunkoshi",
+        "created_at": "2019-01-06 12:31:35",
+        "updated_at": "2019-01-06 12:31:35"
+    },
+    {
+        "id": 310,
+        "district_id": 26,
+        "municipal_name": "Helambu",
+        "created_at": "2019-01-06 12:31:50",
+        "updated_at": "2019-01-06 12:31:50"
+    },
+    {
+        "id": 311,
+        "district_id": 26,
+        "municipal_name": "TripuraSundari",
+        "created_at": "2019-01-06 12:32:07",
+        "updated_at": "2019-01-06 12:32:07"
+    },
+    {
+        "id": 312,
+        "district_id": 27,
+        "municipal_name": "Dhulikhel Municipality",
+        "created_at": "2019-01-06 12:34:34",
+        "updated_at": "2019-01-06 12:34:34"
+    },
+    {
+        "id": 313,
+        "district_id": 27,
+        "municipal_name": "Banepa Municipality",
+        "created_at": "2019-01-06 12:34:48",
+        "updated_at": "2019-01-06 12:34:48"
+    },
+    {
+        "id": 314,
+        "district_id": 27,
+        "municipal_name": "Panauti Municipality",
+        "created_at": "2019-01-06 12:35:02",
+        "updated_at": "2019-01-06 12:35:02"
+    },
+    {
+        "id": 315,
+        "district_id": 27,
+        "municipal_name": "Panchkhal Municipality",
+        "created_at": "2019-01-06 12:35:36",
+        "updated_at": "2019-01-06 12:35:36"
+    },
+    {
+        "id": 316,
+        "district_id": 27,
+        "municipal_name": "Namobuddha Municipality",
+        "created_at": "2019-01-06 12:35:52",
+        "updated_at": "2019-01-06 12:35:52"
+    },
+    {
+        "id": 317,
+        "district_id": 27,
+        "municipal_name": "Mandan Deupur",
+        "created_at": "2019-01-06 12:36:05",
+        "updated_at": "2019-01-06 12:36:05"
+    },
+    {
+        "id": 318,
+        "district_id": 27,
+        "municipal_name": "Khanikhola",
+        "created_at": "2019-01-06 12:36:22",
+        "updated_at": "2019-01-06 12:36:22"
+    },
+    {
+        "id": 319,
+        "district_id": 27,
+        "municipal_name": "Chaunri Deurali",
+        "created_at": "2019-01-06 12:36:57",
+        "updated_at": "2019-01-06 12:36:57"
+    },
+    {
+        "id": 320,
+        "district_id": 27,
+        "municipal_name": "Temal",
+        "created_at": "2019-01-06 12:37:11",
+        "updated_at": "2019-01-06 12:37:11"
+    },
+    {
+        "id": 321,
+        "district_id": 27,
+        "municipal_name": "Bethanchok",
+        "created_at": "2019-01-06 12:37:29",
+        "updated_at": "2019-01-06 12:37:29"
+    },
+    {
+        "id": 322,
+        "district_id": 27,
+        "municipal_name": "Bhumlu",
+        "created_at": "2019-01-06 12:37:46",
+        "updated_at": "2019-01-06 12:37:46"
+    },
+    {
+        "id": 323,
+        "district_id": 27,
+        "municipal_name": "Mahabharat",
+        "created_at": "2019-01-06 12:38:01",
+        "updated_at": "2019-01-06 12:38:01"
+    },
+    {
+        "id": 324,
+        "district_id": 27,
+        "municipal_name": "Roshi",
+        "created_at": "2019-01-06 12:39:00",
+        "updated_at": "2019-01-06 12:39:00"
+    },
+    {
+        "id": 325,
+        "district_id": 28,
+        "municipal_name": "Lalitpur Metropolitan",
+        "created_at": "2019-01-06 12:39:40",
+        "updated_at": "2019-01-06 12:39:40"
+    },
+    {
+        "id": 326,
+        "district_id": 28,
+        "municipal_name": "Godawari Municipality",
+        "created_at": "2019-01-06 12:39:57",
+        "updated_at": "2019-01-06 12:39:57"
+    },
+    {
+        "id": 327,
+        "district_id": 28,
+        "municipal_name": "MahaLaxmi Municipality",
+        "created_at": "2019-01-06 12:40:30",
+        "updated_at": "2019-01-06 12:40:30"
+    },
+    {
+        "id": 328,
+        "district_id": 28,
+        "municipal_name": "Konjyosom",
+        "created_at": "2019-01-06 12:41:19",
+        "updated_at": "2019-01-06 12:41:19"
+    },
+    {
+        "id": 329,
+        "district_id": 28,
+        "municipal_name": "Bagmati",
+        "created_at": "2019-01-06 12:41:39",
+        "updated_at": "2019-01-06 12:41:39"
+    },
+    {
+        "id": 330,
+        "district_id": 28,
+        "municipal_name": "Mahankal",
+        "created_at": "2019-01-06 12:41:57",
+        "updated_at": "2019-01-06 12:41:57"
+    },
+    {
+        "id": 331,
+        "district_id": 29,
+        "municipal_name": "Changunarayan Municipality",
+        "created_at": "2019-01-06 12:42:23",
+        "updated_at": "2019-01-06 12:42:23"
+    },
+    {
+        "id": 332,
+        "district_id": 29,
+        "municipal_name": "Bhaktapur Municipality",
+        "created_at": "2019-01-06 12:42:49",
+        "updated_at": "2019-01-06 12:42:49"
+    },
+    {
+        "id": 333,
+        "district_id": 29,
+        "municipal_name": "Madhyapur Municipality",
+        "created_at": "2019-01-06 12:43:11",
+        "updated_at": "2019-01-06 12:43:11"
+    },
+    {
+        "id": 334,
+        "district_id": 29,
+        "municipal_name": "Surya Binayak Municipality",
+        "created_at": "2019-01-06 12:43:36",
+        "updated_at": "2019-01-06 12:43:36"
+    },
+    {
+        "id": 335,
+        "district_id": 30,
+        "municipal_name": "Kathmandu Metropolitan",
+        "created_at": "2019-01-06 12:44:39",
+        "updated_at": "2019-01-06 12:44:39"
+    },
+    {
+        "id": 336,
+        "district_id": 30,
+        "municipal_name": "Kageswori-Manohara Municipality",
+        "created_at": "2019-01-06 12:44:56",
+        "updated_at": "2019-01-06 12:44:56"
+    },
+    {
+        "id": 337,
+        "district_id": 30,
+        "municipal_name": "Kirtipur Municipality",
+        "created_at": "2019-01-06 12:45:14",
+        "updated_at": "2019-01-06 12:45:14"
+    },
+    {
+        "id": 338,
+        "district_id": 30,
+        "municipal_name": "Gokarneshwor Municipality",
+        "created_at": "2019-01-06 12:45:45",
+        "updated_at": "2019-01-06 12:45:45"
+    },
+    {
+        "id": 339,
+        "district_id": 30,
+        "municipal_name": "Chandragiri Municipality",
+        "created_at": "2019-01-06 12:46:07",
+        "updated_at": "2019-01-06 12:46:07"
+    },
+    {
+        "id": 340,
+        "district_id": 30,
+        "municipal_name": "Tokha Municipality",
+        "created_at": "2019-01-06 12:46:25",
+        "updated_at": "2019-01-06 12:46:25"
+    },
+    {
+        "id": 341,
+        "district_id": 30,
+        "municipal_name": "Tarkeshwor Municiplaity",
+        "created_at": "2019-01-06 12:47:09",
+        "updated_at": "2019-01-06 12:47:09"
+    },
+    {
+        "id": 342,
+        "district_id": 30,
+        "municipal_name": "Daxinkali Municipality",
+        "created_at": "2019-01-06 12:47:25",
+        "updated_at": "2019-01-06 12:47:25"
+    },
+    {
+        "id": 343,
+        "district_id": 30,
+        "municipal_name": "Nagarjun Municipality",
+        "created_at": "2019-01-06 12:47:49",
+        "updated_at": "2019-01-06 12:47:49"
+    },
+    {
+        "id": 344,
+        "district_id": 30,
+        "municipal_name": "Budhanialkantha Municipality",
+        "created_at": "2019-01-06 12:48:14",
+        "updated_at": "2019-01-06 12:48:14"
+    },
+    {
+        "id": 345,
+        "district_id": 30,
+        "municipal_name": "Sankharapur Municipality",
+        "created_at": "2019-01-06 12:48:33",
+        "updated_at": "2019-01-06 12:48:33"
+    },
+    {
+        "id": 346,
+        "district_id": 31,
+        "municipal_name": "Bidur Municipality",
+        "created_at": "2019-01-06 12:51:05",
+        "updated_at": "2019-01-06 12:51:05"
+    },
+    {
+        "id": 347,
+        "district_id": 31,
+        "municipal_name": "Belkot Gadhi Municipality",
+        "created_at": "2019-01-06 12:51:25",
+        "updated_at": "2019-01-06 12:51:25"
+    },
+    {
+        "id": 348,
+        "district_id": 31,
+        "municipal_name": "Kakani",
+        "created_at": "2019-01-06 12:51:43",
+        "updated_at": "2019-01-06 12:51:43"
+    },
+    {
+        "id": 349,
+        "district_id": 31,
+        "municipal_name": "Kispang",
+        "created_at": "2019-01-06 12:51:57",
+        "updated_at": "2019-01-06 12:51:57"
+    },
+    {
+        "id": 350,
+        "district_id": 31,
+        "municipal_name": "Tadi",
+        "created_at": "2019-01-06 12:52:15",
+        "updated_at": "2019-01-06 12:52:15"
+    },
+    {
+        "id": 351,
+        "district_id": 31,
+        "municipal_name": "Tarkeshwor",
+        "created_at": "2019-01-06 12:52:29",
+        "updated_at": "2019-01-06 12:52:29"
+    },
+    {
+        "id": 352,
+        "district_id": 31,
+        "municipal_name": "Dupcheshwor",
+        "created_at": "2019-01-06 12:52:45",
+        "updated_at": "2019-01-06 12:52:45"
+    },
+    {
+        "id": 353,
+        "district_id": 31,
+        "municipal_name": "PanchaKanya",
+        "created_at": "2019-01-06 12:53:00",
+        "updated_at": "2019-01-06 12:53:00"
+    },
+    {
+        "id": 354,
+        "district_id": 31,
+        "municipal_name": "Likhu",
+        "created_at": "2019-01-06 12:53:43",
+        "updated_at": "2019-01-06 12:53:43"
+    },
+    {
+        "id": 355,
+        "district_id": 31,
+        "municipal_name": "Meghang",
+        "created_at": "2019-01-06 13:01:25",
+        "updated_at": "2019-01-06 13:01:25"
+    },
+    {
+        "id": 356,
+        "district_id": 31,
+        "municipal_name": "Shivpuri",
+        "created_at": "2019-01-06 13:01:43",
+        "updated_at": "2019-01-06 13:01:43"
+    },
+    {
+        "id": 357,
+        "district_id": 31,
+        "municipal_name": "Surya Gadhi",
+        "created_at": "2019-01-06 13:02:05",
+        "updated_at": "2019-01-06 13:02:05"
+    },
+    {
+        "id": 358,
+        "district_id": 32,
+        "municipal_name": "Uttar Gaya",
+        "created_at": "2019-01-06 13:03:08",
+        "updated_at": "2019-01-06 13:03:08"
+    },
+    {
+        "id": 359,
+        "district_id": 32,
+        "municipal_name": "Kalika",
+        "created_at": "2019-01-06 13:03:28",
+        "updated_at": "2019-01-06 13:03:28"
+    },
+    {
+        "id": 360,
+        "district_id": 32,
+        "municipal_name": "GosaiKunda",
+        "created_at": "2019-01-06 13:03:48",
+        "updated_at": "2019-01-06 13:03:48"
+    },
+    {
+        "id": 361,
+        "district_id": 32,
+        "municipal_name": "NauKunda",
+        "created_at": "2019-01-06 13:04:09",
+        "updated_at": "2019-01-06 13:04:09"
+    },
+    {
+        "id": 362,
+        "district_id": 32,
+        "municipal_name": "ParbatiKunda",
+        "created_at": "2019-01-06 13:04:29",
+        "updated_at": "2019-01-06 13:04:29"
+    },
+    {
+        "id": 363,
+        "district_id": 33,
+        "municipal_name": "Dhunibesi Municipality",
+        "created_at": "2019-01-06 13:05:21",
+        "updated_at": "2019-01-06 13:05:21"
+    },
+    {
+        "id": 364,
+        "district_id": 33,
+        "municipal_name": "Nilkantha Municipality",
+        "created_at": "2019-01-06 13:06:38",
+        "updated_at": "2019-01-06 13:06:38"
+    },
+    {
+        "id": 365,
+        "district_id": 33,
+        "municipal_name": "Khaniyabas",
+        "created_at": "2019-01-06 13:06:59",
+        "updated_at": "2019-01-06 13:06:59"
+    },
+    {
+        "id": 366,
+        "district_id": 33,
+        "municipal_name": "Gajuri",
+        "created_at": "2019-01-06 13:08:26",
+        "updated_at": "2019-01-06 13:08:26"
+    },
+    {
+        "id": 367,
+        "district_id": 33,
+        "municipal_name": "Galchhi",
+        "created_at": "2019-01-06 13:08:48",
+        "updated_at": "2019-01-06 13:08:48"
+    },
+    {
+        "id": 368,
+        "district_id": 33,
+        "municipal_name": "Ganga Jamuna",
+        "created_at": "2019-01-06 13:09:09",
+        "updated_at": "2019-01-06 13:09:09"
+    },
+    {
+        "id": 369,
+        "district_id": 33,
+        "municipal_name": "Jwalamukhi",
+        "created_at": "2019-01-06 13:09:28",
+        "updated_at": "2019-01-06 13:09:28"
+    },
+    {
+        "id": 370,
+        "district_id": 33,
+        "municipal_name": "Thakre",
+        "created_at": "2019-01-06 13:09:50",
+        "updated_at": "2019-01-06 13:09:50"
+    },
+    {
+        "id": 371,
+        "district_id": 33,
+        "municipal_name": "Netrawati",
+        "created_at": "2019-01-06 13:10:06",
+        "updated_at": "2019-01-06 13:10:06"
+    },
+    {
+        "id": 372,
+        "district_id": 33,
+        "municipal_name": "Benighat Rorang",
+        "created_at": "2019-01-06 13:10:22",
+        "updated_at": "2019-01-06 13:10:22"
+    },
+    {
+        "id": 373,
+        "district_id": 33,
+        "municipal_name": "Rubi Valley",
+        "created_at": "2019-01-06 13:10:36",
+        "updated_at": "2019-01-06 13:10:36"
+    },
+    {
+        "id": 374,
+        "district_id": 33,
+        "municipal_name": "Sidda Lekh",
+        "created_at": "2019-01-06 13:10:50",
+        "updated_at": "2019-01-06 13:10:50"
+    },
+    {
+        "id": 375,
+        "district_id": 33,
+        "municipal_name": "Tripura Sundari",
+        "created_at": "2019-01-06 13:11:10",
+        "updated_at": "2019-01-06 13:11:10"
+    },
+    {
+        "id": 376,
+        "district_id": 34,
+        "municipal_name": "Hetaunda Sub-Metropolitan",
+        "created_at": "2019-01-06 13:12:09",
+        "updated_at": "2019-01-06 13:12:09"
+    },
+    {
+        "id": 377,
+        "district_id": 34,
+        "municipal_name": "Thaha Municipality ",
+        "created_at": "2019-01-06 13:12:44",
+        "updated_at": "2019-01-06 13:12:44"
+    },
+    {
+        "id": 378,
+        "district_id": 34,
+        "municipal_name": "Indra Sarobar",
+        "created_at": "2019-01-06 13:13:01",
+        "updated_at": "2019-01-06 13:13:01"
+    },
+    {
+        "id": 379,
+        "district_id": 34,
+        "municipal_name": "Kailash",
+        "created_at": "2019-01-06 13:13:21",
+        "updated_at": "2019-01-06 13:13:21"
+    },
+    {
+        "id": 380,
+        "district_id": 34,
+        "municipal_name": "Bakaiya",
+        "created_at": "2019-01-06 13:13:37",
+        "updated_at": "2019-01-06 13:13:37"
+    },
+    {
+        "id": 381,
+        "district_id": 34,
+        "municipal_name": "Bagmati",
+        "created_at": "2019-01-06 13:13:55",
+        "updated_at": "2019-01-06 13:13:55"
+    },
+    {
+        "id": 382,
+        "district_id": 34,
+        "municipal_name": "Bhimphedi",
+        "created_at": "2019-01-06 13:14:13",
+        "updated_at": "2019-01-06 13:14:13"
+    },
+    {
+        "id": 383,
+        "district_id": 34,
+        "municipal_name": "Makawanpur Gadhi",
+        "created_at": "2019-01-06 13:14:36",
+        "updated_at": "2019-01-06 13:14:36"
+    },
+    {
+        "id": 384,
+        "district_id": 34,
+        "municipal_name": "Manahari",
+        "created_at": "2019-01-06 13:22:30",
+        "updated_at": "2019-01-06 13:22:30"
+    },
+    {
+        "id": 385,
+        "district_id": 34,
+        "municipal_name": "Raksirang",
+        "created_at": "2019-01-06 13:23:12",
+        "updated_at": "2019-01-06 13:23:12"
+    },
+    {
+        "id": 388,
+        "district_id": 35,
+        "municipal_name": "Bharatpur Metropolitan",
+        "created_at": "2019-01-06 13:25:32",
+        "updated_at": "2019-01-06 13:25:32"
+    },
+    {
+        "id": 389,
+        "district_id": 35,
+        "municipal_name": "Kalika Municipality",
+        "created_at": "2019-01-06 13:25:48",
+        "updated_at": "2019-01-06 13:25:48"
+    },
+    {
+        "id": 390,
+        "district_id": 35,
+        "municipal_name": "Khairhani Municipality",
+        "created_at": "2019-01-06 13:26:10",
+        "updated_at": "2019-01-06 13:26:10"
+    },
+    {
+        "id": 391,
+        "district_id": 35,
+        "municipal_name": "Madi Municipality",
+        "created_at": "2019-01-06 13:26:33",
+        "updated_at": "2019-01-06 13:26:33"
+    },
+    {
+        "id": 392,
+        "district_id": 35,
+        "municipal_name": "Ratna Nagar Municipality",
+        "created_at": "2019-01-06 13:27:21",
+        "updated_at": "2019-01-06 13:27:21"
+    },
+    {
+        "id": 393,
+        "district_id": 35,
+        "municipal_name": "Rapti Municipality",
+        "created_at": "2019-01-06 13:27:39",
+        "updated_at": "2019-01-06 13:27:39"
+    },
+    {
+        "id": 394,
+        "district_id": 35,
+        "municipal_name": "Ichchhakamana",
+        "created_at": "2019-01-06 13:28:09",
+        "updated_at": "2019-01-06 13:28:09"
+    },
+    {
+        "id": 395,
+        "district_id": 36,
+        "municipal_name": "Gorkha Municipality",
+        "created_at": "2019-01-06 13:29:01",
+        "updated_at": "2019-01-06 13:29:01"
+    },
+    {
+        "id": 396,
+        "district_id": 36,
+        "municipal_name": "Palungtar Municipality",
+        "created_at": "2019-01-06 13:29:24",
+        "updated_at": "2019-01-06 13:29:24"
+    },
+    {
+        "id": 397,
+        "district_id": 36,
+        "municipal_name": "Sulikot",
+        "created_at": "2019-01-06 13:29:43",
+        "updated_at": "2019-01-06 13:29:43"
+    },
+    {
+        "id": 398,
+        "district_id": 36,
+        "municipal_name": "Siranchok",
+        "created_at": "2019-01-06 13:30:08",
+        "updated_at": "2019-01-06 13:30:08"
+    },
+    {
+        "id": 399,
+        "district_id": 36,
+        "municipal_name": "Ajirkot",
+        "created_at": "2019-01-06 13:30:37",
+        "updated_at": "2019-01-06 13:30:37"
+    },
+    {
+        "id": 400,
+        "district_id": 36,
+        "municipal_name": "Aarughat",
+        "created_at": "2019-01-06 13:31:19",
+        "updated_at": "2019-01-06 13:31:19"
+    },
+    {
+        "id": 401,
+        "district_id": 36,
+        "municipal_name": "Gandaki",
+        "created_at": "2019-01-06 13:31:48",
+        "updated_at": "2019-01-06 13:31:48"
+    },
+    {
+        "id": 402,
+        "district_id": 36,
+        "municipal_name": "Chumanubri",
+        "created_at": "2019-01-06 13:33:04",
+        "updated_at": "2019-01-06 13:33:04"
+    },
+    {
+        "id": 403,
+        "district_id": 36,
+        "municipal_name": "Dharche",
+        "created_at": "2019-01-06 13:33:28",
+        "updated_at": "2019-01-06 13:33:28"
+    },
+    {
+        "id": 404,
+        "district_id": 36,
+        "municipal_name": "Bhimsen",
+        "created_at": "2019-01-06 13:33:46",
+        "updated_at": "2019-01-06 13:33:46"
+    },
+    {
+        "id": 405,
+        "district_id": 36,
+        "municipal_name": "Shahid Lakhan",
+        "created_at": "2019-01-06 13:34:01",
+        "updated_at": "2019-01-06 13:34:01"
+    },
+    {
+        "id": 406,
+        "district_id": 37,
+        "municipal_name": "Besishahar Municipality",
+        "created_at": "2019-01-06 13:35:03",
+        "updated_at": "2019-01-06 13:35:03"
+    },
+    {
+        "id": 407,
+        "district_id": 37,
+        "municipal_name": "Madhya Nepal Municipality",
+        "created_at": "2019-01-06 13:35:27",
+        "updated_at": "2019-01-06 13:35:27"
+    },
+    {
+        "id": 408,
+        "district_id": 37,
+        "municipal_name": "Rainas Municipality",
+        "created_at": "2019-01-06 13:35:45",
+        "updated_at": "2019-01-06 13:35:45"
+    },
+    {
+        "id": 409,
+        "district_id": 37,
+        "municipal_name": "Sundarbazar Municipality",
+        "created_at": "2019-01-06 13:36:26",
+        "updated_at": "2019-01-06 13:36:26"
+    },
+    {
+        "id": 410,
+        "district_id": 37,
+        "municipal_name": "Kabahola Sothar",
+        "created_at": "2019-01-06 13:36:44",
+        "updated_at": "2019-01-06 13:36:44"
+    },
+    {
+        "id": 411,
+        "district_id": 37,
+        "municipal_name": "Dhudh Pokhari",
+        "created_at": "2019-01-06 13:36:58",
+        "updated_at": "2019-01-06 13:36:58"
+    },
+    {
+        "id": 412,
+        "district_id": 37,
+        "municipal_name": "Dordi",
+        "created_at": "2019-01-06 13:37:13",
+        "updated_at": "2019-01-06 13:37:13"
+    },
+    {
+        "id": 413,
+        "district_id": 37,
+        "municipal_name": "Marsyangdi",
+        "created_at": "2019-01-06 13:37:26",
+        "updated_at": "2019-01-06 13:37:26"
+    },
+    {
+        "id": 414,
+        "district_id": 38,
+        "municipal_name": "Bhanu Municipality",
+        "created_at": "2019-01-06 18:12:44",
+        "updated_at": "2019-01-06 18:12:44"
+    },
+    {
+        "id": 415,
+        "district_id": 38,
+        "municipal_name": "Bhimad Minucipality",
+        "created_at": "2019-01-06 18:13:27",
+        "updated_at": "2019-01-06 18:13:27"
+    },
+    {
+        "id": 416,
+        "district_id": 38,
+        "municipal_name": "Byas Minucipality",
+        "created_at": "2019-01-06 18:14:05",
+        "updated_at": "2019-01-06 18:14:05"
+    },
+    {
+        "id": 417,
+        "district_id": 38,
+        "municipal_name": "Sukla Gandaki Municipality",
+        "created_at": "2019-01-06 18:14:37",
+        "updated_at": "2019-01-06 18:14:37"
+    },
+    {
+        "id": 418,
+        "district_id": 38,
+        "municipal_name": "Aanbu Khaireni",
+        "created_at": "2019-01-06 18:14:56",
+        "updated_at": "2019-01-06 18:14:56"
+    },
+    {
+        "id": 419,
+        "district_id": 38,
+        "municipal_name": "Rishing",
+        "created_at": "2019-01-06 18:15:16",
+        "updated_at": "2019-01-06 18:15:16"
+    },
+    {
+        "id": 420,
+        "district_id": 38,
+        "municipal_name": "Ghiring",
+        "created_at": "2019-01-06 18:15:37",
+        "updated_at": "2019-01-06 18:15:37"
+    },
+    {
+        "id": 421,
+        "district_id": 38,
+        "municipal_name": "Devghat",
+        "created_at": "2019-01-06 18:15:55",
+        "updated_at": "2019-01-06 18:15:55"
+    },
+    {
+        "id": 422,
+        "district_id": 38,
+        "municipal_name": "Myagde",
+        "created_at": "2019-01-06 18:16:35",
+        "updated_at": "2019-01-06 18:16:35"
+    },
+    {
+        "id": 423,
+        "district_id": 38,
+        "municipal_name": "Bandipur",
+        "created_at": "2019-01-06 18:16:54",
+        "updated_at": "2019-01-06 18:16:54"
+    },
+    {
+        "id": 424,
+        "district_id": 39,
+        "municipal_name": "Galyang Municipality",
+        "created_at": "2019-01-06 18:17:24",
+        "updated_at": "2019-01-06 18:17:24"
+    },
+    {
+        "id": 425,
+        "district_id": 39,
+        "municipal_name": "Chapakot Municipality",
+        "created_at": "2019-01-06 18:17:51",
+        "updated_at": "2019-01-06 18:17:51"
+    },
+    {
+        "id": 426,
+        "district_id": 39,
+        "municipal_name": "Putalibazar Municipality",
+        "created_at": "2019-01-06 18:18:12",
+        "updated_at": "2019-01-06 18:18:12"
+    },
+    {
+        "id": 427,
+        "district_id": 39,
+        "municipal_name": "Bhirkot Municipality",
+        "created_at": "2019-01-06 18:18:37",
+        "updated_at": "2019-01-06 18:18:37"
+    },
+    {
+        "id": 428,
+        "district_id": 39,
+        "municipal_name": "Waling Municipality",
+        "created_at": "2019-01-06 18:19:39",
+        "updated_at": "2019-01-06 18:19:39"
+    },
+    {
+        "id": 429,
+        "district_id": 39,
+        "municipal_name": "Arjun Chaupari",
+        "created_at": "2019-01-06 18:20:06",
+        "updated_at": "2019-01-06 18:20:06"
+    },
+    {
+        "id": 430,
+        "district_id": 39,
+        "municipal_name": "Aandhi Khola",
+        "created_at": "2019-01-06 18:20:28",
+        "updated_at": "2019-01-06 18:20:28"
+    },
+    {
+        "id": 431,
+        "district_id": 39,
+        "municipal_name": "Kali Gandaki",
+        "created_at": "2019-01-06 18:20:49",
+        "updated_at": "2019-01-06 18:20:49"
+    },
+    {
+        "id": 432,
+        "district_id": 39,
+        "municipal_name": "Phedi Khola",
+        "created_at": "2019-01-06 18:21:55",
+        "updated_at": "2019-01-06 18:21:55"
+    },
+    {
+        "id": 433,
+        "district_id": 39,
+        "municipal_name": "Biruwa",
+        "created_at": "2019-01-06 18:22:25",
+        "updated_at": "2019-01-06 18:22:25"
+    },
+    {
+        "id": 434,
+        "district_id": 39,
+        "municipal_name": "Harinas",
+        "created_at": "2019-01-06 18:24:18",
+        "updated_at": "2019-01-06 18:24:18"
+    },
+    {
+        "id": 435,
+        "district_id": 40,
+        "municipal_name": "Pokhara Lekhnath Metropolitan",
+        "created_at": "2019-01-06 18:25:21",
+        "updated_at": "2019-01-06 18:25:21"
+    },
+    {
+        "id": 436,
+        "district_id": 40,
+        "municipal_name": "Annapurna",
+        "created_at": "2019-01-06 18:25:39",
+        "updated_at": "2019-01-06 18:25:39"
+    },
+    {
+        "id": 437,
+        "district_id": 40,
+        "municipal_name": "Machhapuchhre",
+        "created_at": "2019-01-06 18:26:00",
+        "updated_at": "2019-01-06 18:26:00"
+    },
+    {
+        "id": 438,
+        "district_id": 40,
+        "municipal_name": "Madi",
+        "created_at": "2019-01-06 18:26:24",
+        "updated_at": "2019-01-06 18:26:24"
+    },
+    {
+        "id": 439,
+        "district_id": 40,
+        "municipal_name": "Rupa",
+        "created_at": "2019-01-06 18:27:17",
+        "updated_at": "2019-01-06 18:27:17"
+    },
+    {
+        "id": 440,
+        "district_id": 41,
+        "municipal_name": "Chame",
+        "created_at": "2019-01-06 18:27:41",
+        "updated_at": "2019-01-06 18:27:41"
+    },
+    {
+        "id": 441,
+        "district_id": 41,
+        "municipal_name": "Nar Phu",
+        "created_at": "2019-01-06 18:27:59",
+        "updated_at": "2019-01-06 18:27:59"
+    },
+    {
+        "id": 442,
+        "district_id": 41,
+        "municipal_name": "Nashong",
+        "created_at": "2019-01-06 18:28:15",
+        "updated_at": "2019-01-06 18:28:15"
+    },
+    {
+        "id": 443,
+        "district_id": 41,
+        "municipal_name": "Nesyang",
+        "created_at": "2019-01-06 18:28:55",
+        "updated_at": "2019-01-06 18:28:55"
+    },
+    {
+        "id": 444,
+        "district_id": 42,
+        "municipal_name": "Gharpajhong",
+        "created_at": "2019-01-06 18:30:11",
+        "updated_at": "2019-01-06 18:30:11"
+    },
+    {
+        "id": 445,
+        "district_id": 42,
+        "municipal_name": "Thasang",
+        "created_at": "2019-01-06 18:30:34",
+        "updated_at": "2019-01-06 18:30:34"
+    },
+    {
+        "id": 446,
+        "district_id": 42,
+        "municipal_name": "Dalome",
+        "created_at": "2019-01-06 18:30:52",
+        "updated_at": "2019-01-06 18:30:52"
+    },
+    {
+        "id": 447,
+        "district_id": 42,
+        "municipal_name": "Lomanthang",
+        "created_at": "2019-01-06 18:31:13",
+        "updated_at": "2019-01-06 18:31:13"
+    },
+    {
+        "id": 448,
+        "district_id": 42,
+        "municipal_name": "Barha Gaun Muktichhetra",
+        "created_at": "2019-01-06 18:31:30",
+        "updated_at": "2019-01-06 18:31:30"
+    },
+    {
+        "id": 449,
+        "district_id": 43,
+        "municipal_name": "Beni Municipality",
+        "created_at": "2019-01-06 18:32:48",
+        "updated_at": "2019-01-06 18:32:48"
+    },
+    {
+        "id": 450,
+        "district_id": 43,
+        "municipal_name": "Annapurna",
+        "created_at": "2019-01-06 18:33:08",
+        "updated_at": "2019-01-06 18:33:08"
+    },
+    {
+        "id": 451,
+        "district_id": 43,
+        "municipal_name": "Dhawalagiri",
+        "created_at": "2019-01-06 18:33:35",
+        "updated_at": "2019-01-06 18:33:35"
+    },
+    {
+        "id": 452,
+        "district_id": 43,
+        "municipal_name": "Mangala",
+        "created_at": "2019-01-06 18:34:31",
+        "updated_at": "2019-01-06 18:34:31"
+    },
+    {
+        "id": 453,
+        "district_id": 43,
+        "municipal_name": "Malika",
+        "created_at": "2019-01-06 18:34:52",
+        "updated_at": "2019-01-06 18:34:52"
+    },
+    {
+        "id": 454,
+        "district_id": 43,
+        "municipal_name": "Raghu Ganga",
+        "created_at": "2019-01-06 18:35:14",
+        "updated_at": "2019-01-06 18:35:14"
+    },
+    {
+        "id": 455,
+        "district_id": 44,
+        "municipal_name": "Kushma Municipality",
+        "created_at": "2019-01-06 18:36:51",
+        "updated_at": "2019-01-06 18:36:51"
+    },
+    {
+        "id": 456,
+        "district_id": 44,
+        "municipal_name": "Phalebas Municipality",
+        "created_at": "2019-01-06 18:37:20",
+        "updated_at": "2019-01-06 18:37:20"
+    },
+    {
+        "id": 457,
+        "district_id": 44,
+        "municipal_name": "Jaljala",
+        "created_at": "2019-01-06 18:38:03",
+        "updated_at": "2019-01-06 18:38:03"
+    },
+    {
+        "id": 458,
+        "district_id": 44,
+        "municipal_name": "Painyoo",
+        "created_at": "2019-01-06 18:38:29",
+        "updated_at": "2019-01-06 18:38:29"
+    },
+    {
+        "id": 459,
+        "district_id": 44,
+        "municipal_name": "Maha Shila",
+        "created_at": "2019-01-06 18:38:47",
+        "updated_at": "2019-01-06 18:38:47"
+    },
+    {
+        "id": 460,
+        "district_id": 44,
+        "municipal_name": "Modi",
+        "created_at": "2019-01-06 18:39:13",
+        "updated_at": "2019-01-06 18:39:13"
+    },
+    {
+        "id": 461,
+        "district_id": 44,
+        "municipal_name": "Bihadi",
+        "created_at": "2019-01-06 18:39:58",
+        "updated_at": "2019-01-06 18:39:58"
+    },
+    {
+        "id": 462,
+        "district_id": 45,
+        "municipal_name": "Baglung Municipality",
+        "created_at": "2019-01-06 18:40:36",
+        "updated_at": "2019-01-06 18:40:36"
+    },
+    {
+        "id": 463,
+        "district_id": 45,
+        "municipal_name": "Galkot Municipality",
+        "created_at": "2019-01-06 18:41:14",
+        "updated_at": "2019-01-06 18:41:14"
+    },
+    {
+        "id": 464,
+        "district_id": 45,
+        "municipal_name": "Jaimini Municipality",
+        "created_at": "2019-01-06 18:42:03",
+        "updated_at": "2019-01-06 18:42:03"
+    },
+    {
+        "id": 465,
+        "district_id": 45,
+        "municipal_name": "Dhorpatan Municipality",
+        "created_at": "2019-01-06 18:42:22",
+        "updated_at": "2019-01-06 18:42:22"
+    },
+    {
+        "id": 466,
+        "district_id": 45,
+        "municipal_name": "Bareng",
+        "created_at": "2019-01-06 18:42:43",
+        "updated_at": "2019-01-06 18:42:43"
+    },
+    {
+        "id": 467,
+        "district_id": 45,
+        "municipal_name": "Kathe Khola",
+        "created_at": "2019-01-06 18:43:05",
+        "updated_at": "2019-01-06 18:43:05"
+    },
+    {
+        "id": 468,
+        "district_id": 45,
+        "municipal_name": "Taman Khola",
+        "created_at": "2019-01-06 18:43:24",
+        "updated_at": "2019-01-06 18:43:24"
+    },
+    {
+        "id": 469,
+        "district_id": 45,
+        "municipal_name": "Tara Khola",
+        "created_at": "2019-01-06 18:43:47",
+        "updated_at": "2019-01-06 18:43:47"
+    },
+    {
+        "id": 470,
+        "district_id": 45,
+        "municipal_name": "Nisi Khola",
+        "created_at": "2019-01-06 18:44:07",
+        "updated_at": "2019-01-06 18:44:07"
+    },
+    {
+        "id": 471,
+        "district_id": 45,
+        "municipal_name": "Badi Gad",
+        "created_at": "2019-01-06 18:44:28",
+        "updated_at": "2019-01-06 18:44:28"
+    },
+    {
+        "id": 472,
+        "district_id": 46,
+        "municipal_name": "Kawasoti Municipality",
+        "created_at": "2019-01-06 18:45:31",
+        "updated_at": "2019-01-06 18:45:31"
+    },
+    {
+        "id": 473,
+        "district_id": 46,
+        "municipal_name": "Gaindakot Municipality",
+        "created_at": "2019-01-06 18:45:53",
+        "updated_at": "2019-01-06 18:45:53"
+    },
+    {
+        "id": 474,
+        "district_id": 46,
+        "municipal_name": "Devchuli Municipality",
+        "created_at": "2019-01-06 18:46:16",
+        "updated_at": "2019-01-06 18:46:16"
+    },
+    {
+        "id": 475,
+        "district_id": 46,
+        "municipal_name": "Bardaghat Municipality",
+        "created_at": "2019-01-06 18:46:56",
+        "updated_at": "2019-01-06 18:46:56"
+    },
+    {
+        "id": 476,
+        "district_id": 46,
+        "municipal_name": "Madhya Bindu Municipality",
+        "created_at": "2019-01-06 18:47:16",
+        "updated_at": "2019-01-06 18:47:16"
+    },
+    {
+        "id": 477,
+        "district_id": 46,
+        "municipal_name": "Ramgram Municipality",
+        "created_at": "2019-01-06 18:48:02",
+        "updated_at": "2019-01-06 18:48:02"
+    },
+    {
+        "id": 478,
+        "district_id": 46,
+        "municipal_name": "Sunwal Municipality",
+        "created_at": "2019-01-06 18:48:19",
+        "updated_at": "2019-01-06 18:48:19"
+    },
+    {
+        "id": 479,
+        "district_id": 46,
+        "municipal_name": "Triveni Susta",
+        "created_at": "2019-01-06 18:48:36",
+        "updated_at": "2019-01-06 18:48:36"
+    },
+    {
+        "id": 480,
+        "district_id": 46,
+        "municipal_name": "Palhi Nandan",
+        "created_at": "2019-01-06 18:49:08",
+        "updated_at": "2019-01-06 18:49:08"
+    },
+    {
+        "id": 481,
+        "district_id": 46,
+        "municipal_name": "Pratappur",
+        "created_at": "2019-01-06 18:49:29",
+        "updated_at": "2019-01-06 18:49:29"
+    },
+    {
+        "id": 482,
+        "district_id": 46,
+        "municipal_name": "Bungdi Kali",
+        "created_at": "2019-01-06 18:49:48",
+        "updated_at": "2019-01-06 18:49:48"
+    },
+    {
+        "id": 483,
+        "district_id": 46,
+        "municipal_name": "Bulingtar",
+        "created_at": "2019-01-06 18:50:09",
+        "updated_at": "2019-01-06 18:50:09"
+    },
+    {
+        "id": 484,
+        "district_id": 46,
+        "municipal_name": "Binayi",
+        "created_at": "2019-01-06 18:50:28",
+        "updated_at": "2019-01-06 18:50:28"
+    },
+    {
+        "id": 485,
+        "district_id": 46,
+        "municipal_name": "Sarawal",
+        "created_at": "2019-01-06 18:50:47",
+        "updated_at": "2019-01-06 18:50:47"
+    },
+    {
+        "id": 486,
+        "district_id": 46,
+        "municipal_name": "Hupsekot",
+        "created_at": "2019-01-06 18:51:06",
+        "updated_at": "2019-01-06 18:51:06"
+    },
+    {
+        "id": 487,
+        "district_id": 47,
+        "municipal_name": "Musikot Municipality",
+        "created_at": "2019-01-06 18:53:10",
+        "updated_at": "2019-01-06 18:53:10"
+    },
+    {
+        "id": 488,
+        "district_id": 47,
+        "municipal_name": "Resunga Municipality",
+        "created_at": "2019-01-06 18:53:27",
+        "updated_at": "2019-01-06 18:53:27"
+    },
+    {
+        "id": 489,
+        "district_id": 47,
+        "municipal_name": "Isma",
+        "created_at": "2019-01-06 18:54:26",
+        "updated_at": "2019-01-06 18:54:26"
+    },
+    {
+        "id": 490,
+        "district_id": 47,
+        "municipal_name": "Kali Gandaki",
+        "created_at": "2019-01-06 18:54:43",
+        "updated_at": "2019-01-06 18:54:43"
+    },
+    {
+        "id": 491,
+        "district_id": 47,
+        "municipal_name": "Gulmi Durbar",
+        "created_at": "2019-01-06 18:55:02",
+        "updated_at": "2019-01-06 18:55:02"
+    },
+    {
+        "id": 492,
+        "district_id": 47,
+        "municipal_name": "Satyawati",
+        "created_at": "2019-01-06 18:55:24",
+        "updated_at": "2019-01-06 18:55:24"
+    },
+    {
+        "id": 493,
+        "district_id": 47,
+        "municipal_name": "Chandrakot",
+        "created_at": "2019-01-06 18:56:40",
+        "updated_at": "2019-01-06 18:56:40"
+    },
+    {
+        "id": 494,
+        "district_id": 47,
+        "municipal_name": "Ruru",
+        "created_at": "2019-01-06 18:57:01",
+        "updated_at": "2019-01-06 18:57:01"
+    },
+    {
+        "id": 495,
+        "district_id": 47,
+        "municipal_name": "Chhatrakot",
+        "created_at": "2019-01-06 18:57:20",
+        "updated_at": "2019-01-06 18:57:20"
+    },
+    {
+        "id": 496,
+        "district_id": 47,
+        "municipal_name": "Dhurkot",
+        "created_at": "2019-01-06 18:57:41",
+        "updated_at": "2019-01-06 18:57:41"
+    },
+    {
+        "id": 497,
+        "district_id": 47,
+        "municipal_name": "Madane",
+        "created_at": "2019-01-06 18:57:59",
+        "updated_at": "2019-01-06 18:57:59"
+    },
+    {
+        "id": 498,
+        "district_id": 47,
+        "municipal_name": "Malika",
+        "created_at": "2019-01-06 18:58:43",
+        "updated_at": "2019-01-06 18:58:43"
+    },
+    {
+        "id": 499,
+        "district_id": 48,
+        "municipal_name": "Rampur Municipality",
+        "created_at": "2019-01-06 18:59:42",
+        "updated_at": "2019-01-06 18:59:42"
+    },
+    {
+        "id": 500,
+        "district_id": 48,
+        "municipal_name": "Tansen Municipality",
+        "created_at": "2019-01-06 19:00:26",
+        "updated_at": "2019-01-06 19:00:26"
+    },
+    {
+        "id": 501,
+        "district_id": 48,
+        "municipal_name": "Nisdi",
+        "created_at": "2019-01-06 19:00:43",
+        "updated_at": "2019-01-06 19:00:43"
+    },
+    {
+        "id": 502,
+        "district_id": 48,
+        "municipal_name": "Purba Khola",
+        "created_at": "2019-01-06 19:01:00",
+        "updated_at": "2019-01-06 19:01:00"
+    },
+    {
+        "id": 503,
+        "district_id": 48,
+        "municipal_name": "Rambha",
+        "created_at": "2019-01-06 19:01:24",
+        "updated_at": "2019-01-06 19:01:24"
+    },
+    {
+        "id": 504,
+        "district_id": 48,
+        "municipal_name": "Matha Gadhi",
+        "created_at": "2019-01-06 19:01:52",
+        "updated_at": "2019-01-06 19:01:52"
+    },
+    {
+        "id": 505,
+        "district_id": 48,
+        "municipal_name": "Tinau",
+        "created_at": "2019-01-06 19:03:45",
+        "updated_at": "2019-01-06 19:03:45"
+    },
+    {
+        "id": 506,
+        "district_id": 48,
+        "municipal_name": "Bagnaskali",
+        "created_at": "2019-01-06 19:04:51",
+        "updated_at": "2019-01-06 19:04:51"
+    },
+    {
+        "id": 507,
+        "district_id": 48,
+        "municipal_name": "Ribdikot",
+        "created_at": "2019-01-06 19:05:10",
+        "updated_at": "2019-01-06 19:05:10"
+    },
+    {
+        "id": 508,
+        "district_id": 48,
+        "municipal_name": "Raina Devi Chhahara",
+        "created_at": "2019-01-06 19:05:30",
+        "updated_at": "2019-01-06 19:05:30"
+    },
+    {
+        "id": 509,
+        "district_id": 49,
+        "municipal_name": "Butwal Sub-Metropolitan",
+        "created_at": "2019-01-06 19:07:35",
+        "updated_at": "2019-01-06 19:07:35"
+    },
+    {
+        "id": 510,
+        "district_id": 49,
+        "municipal_name": "Devdaha Municipality",
+        "created_at": "2019-01-06 19:07:55",
+        "updated_at": "2019-01-06 19:07:55"
+    },
+    {
+        "id": 511,
+        "district_id": 49,
+        "municipal_name": "Lumbini Sanskritik Municipality",
+        "created_at": "2019-01-06 19:08:22",
+        "updated_at": "2019-01-06 19:08:22"
+    },
+    {
+        "id": 512,
+        "district_id": 49,
+        "municipal_name": "Siddharthanagar Municipality",
+        "created_at": "2019-01-06 19:08:42",
+        "updated_at": "2019-01-06 19:08:42"
+    },
+    {
+        "id": 513,
+        "district_id": 49,
+        "municipal_name": "Saina Maina Municipality",
+        "created_at": "2019-01-06 19:09:03",
+        "updated_at": "2019-01-06 19:09:03"
+    },
+    {
+        "id": 514,
+        "district_id": 49,
+        "municipal_name": "Tilottama Municipality",
+        "created_at": "2019-01-06 19:09:58",
+        "updated_at": "2019-01-06 19:09:58"
+    },
+    {
+        "id": 515,
+        "district_id": 49,
+        "municipal_name": "Gaidahawa",
+        "created_at": "2019-01-06 19:10:17",
+        "updated_at": "2019-01-06 19:10:17"
+    },
+    {
+        "id": 516,
+        "district_id": 49,
+        "municipal_name": "Kanchan",
+        "created_at": "2019-01-06 19:10:35",
+        "updated_at": "2019-01-06 19:10:35"
+    },
+    {
+        "id": 517,
+        "district_id": 49,
+        "municipal_name": "Kotahi Mai",
+        "created_at": "2019-01-06 19:10:59",
+        "updated_at": "2019-01-06 19:10:59"
+    },
+    {
+        "id": 518,
+        "district_id": 49,
+        "municipal_name": "Marchawari",
+        "created_at": "2019-01-06 19:11:19",
+        "updated_at": "2019-01-06 19:11:19"
+    },
+    {
+        "id": 519,
+        "district_id": 49,
+        "municipal_name": "Mayadevi",
+        "created_at": "2019-01-06 19:11:41",
+        "updated_at": "2019-01-06 19:11:41"
+    },
+    {
+        "id": 520,
+        "district_id": 49,
+        "municipal_name": "Om Satiya",
+        "created_at": "2019-01-06 19:12:32",
+        "updated_at": "2019-01-06 19:12:32"
+    },
+    {
+        "id": 521,
+        "district_id": 49,
+        "municipal_name": "Rohini",
+        "created_at": "2019-01-06 19:12:50",
+        "updated_at": "2019-01-06 19:12:50"
+    },
+    {
+        "id": 522,
+        "district_id": 49,
+        "municipal_name": "Sammari Mai",
+        "created_at": "2019-01-06 19:13:11",
+        "updated_at": "2019-01-06 19:13:11"
+    },
+    {
+        "id": 523,
+        "district_id": 49,
+        "municipal_name": "Siyari",
+        "created_at": "2019-01-06 19:13:36",
+        "updated_at": "2019-01-06 19:13:36"
+    },
+    {
+        "id": 524,
+        "district_id": 49,
+        "municipal_name": "Suddodhana",
+        "created_at": "2019-01-06 19:14:24",
+        "updated_at": "2019-01-06 19:14:24"
+    },
+    {
+        "id": 525,
+        "district_id": 50,
+        "municipal_name": "Kapilbastu Municipality",
+        "created_at": "2019-01-06 19:14:58",
+        "updated_at": "2019-01-06 19:14:58"
+    },
+    {
+        "id": 526,
+        "district_id": 50,
+        "municipal_name": "Buddabhumi Municipality",
+        "created_at": "2019-01-06 19:15:18",
+        "updated_at": "2019-01-06 19:15:18"
+    },
+    {
+        "id": 527,
+        "district_id": 50,
+        "municipal_name": "Shivaraj Municipality",
+        "created_at": "2019-01-06 19:15:39",
+        "updated_at": "2019-01-06 19:15:39"
+    },
+    {
+        "id": 528,
+        "district_id": 50,
+        "municipal_name": "Maharajganj Municipality",
+        "created_at": "2019-01-06 19:15:59",
+        "updated_at": "2019-01-06 19:15:59"
+    },
+    {
+        "id": 529,
+        "district_id": 50,
+        "municipal_name": "Krishna Nagar Municipality",
+        "created_at": "2019-01-06 19:16:17",
+        "updated_at": "2019-01-06 19:16:17"
+    },
+    {
+        "id": 530,
+        "district_id": 50,
+        "municipal_name": "Banganga Municipality",
+        "created_at": "2019-01-06 19:16:38",
+        "updated_at": "2019-01-06 19:16:38"
+    },
+    {
+        "id": 531,
+        "district_id": 50,
+        "municipal_name": "Mayadevi",
+        "created_at": "2019-01-06 19:16:58",
+        "updated_at": "2019-01-06 19:16:58"
+    },
+    {
+        "id": 532,
+        "district_id": 50,
+        "municipal_name": "Yashodhara",
+        "created_at": "2019-01-06 19:17:17",
+        "updated_at": "2019-01-06 19:17:17"
+    },
+    {
+        "id": 533,
+        "district_id": 50,
+        "municipal_name": "Suddodhana",
+        "created_at": "2019-01-06 19:17:38",
+        "updated_at": "2019-01-06 19:17:38"
+    },
+    {
+        "id": 534,
+        "district_id": 50,
+        "municipal_name": "Bijay Nagar",
+        "created_at": "2019-01-06 19:17:59",
+        "updated_at": "2019-01-06 19:17:59"
+    },
+    {
+        "id": 535,
+        "district_id": 51,
+        "municipal_name": "Sandhikharka Municipality",
+        "created_at": "2019-01-06 19:19:15",
+        "updated_at": "2019-01-06 19:19:15"
+    },
+    {
+        "id": 536,
+        "district_id": 51,
+        "municipal_name": "Shit Ganga Municipality",
+        "created_at": "2019-01-06 19:19:35",
+        "updated_at": "2019-01-06 19:19:35"
+    },
+    {
+        "id": 537,
+        "district_id": 51,
+        "municipal_name": "Bhumikasthan Municipality",
+        "created_at": "2019-01-06 19:19:55",
+        "updated_at": "2019-01-06 19:19:55"
+    },
+    {
+        "id": 538,
+        "district_id": 51,
+        "municipal_name": "Chhatra Dev",
+        "created_at": "2019-01-06 19:20:16",
+        "updated_at": "2019-01-06 19:20:16"
+    },
+    {
+        "id": 539,
+        "district_id": 51,
+        "municipal_name": "Panini",
+        "created_at": "2019-01-06 19:20:35",
+        "updated_at": "2019-01-06 19:20:35"
+    },
+    {
+        "id": 540,
+        "district_id": 51,
+        "municipal_name": "Malarani",
+        "created_at": "2019-01-06 19:20:50",
+        "updated_at": "2019-01-06 19:20:50"
+    },
+    {
+        "id": 541,
+        "district_id": 52,
+        "municipal_name": "Pyuthan Municipality",
+        "created_at": "2019-01-06 19:22:13",
+        "updated_at": "2019-01-06 19:22:13"
+    },
+    {
+        "id": 542,
+        "district_id": 52,
+        "municipal_name": "Swargadwari Municipality",
+        "created_at": "2019-01-06 19:22:35",
+        "updated_at": "2019-01-06 19:22:35"
+    },
+    {
+        "id": 543,
+        "district_id": 52,
+        "municipal_name": "Gaumukhi",
+        "created_at": "2019-01-06 19:23:03",
+        "updated_at": "2019-01-06 19:23:03"
+    },
+    {
+        "id": 544,
+        "district_id": 52,
+        "municipal_name": "Mandavi",
+        "created_at": "2019-01-06 19:23:26",
+        "updated_at": "2019-01-06 19:23:26"
+    },
+    {
+        "id": 545,
+        "district_id": 52,
+        "municipal_name": "Sarumarani",
+        "created_at": "2019-01-06 19:23:49",
+        "updated_at": "2019-01-06 19:23:49"
+    },
+    {
+        "id": 546,
+        "district_id": 52,
+        "municipal_name": "Mallarani",
+        "created_at": "2019-01-06 19:25:01",
+        "updated_at": "2019-01-06 19:25:01"
+    },
+    {
+        "id": 547,
+        "district_id": 52,
+        "municipal_name": "Nau Bahini",
+        "created_at": "2019-01-06 19:25:24",
+        "updated_at": "2019-01-06 19:25:24"
+    },
+    {
+        "id": 548,
+        "district_id": 52,
+        "municipal_name": "Jhimaruk",
+        "created_at": "2019-01-06 19:25:44",
+        "updated_at": "2019-01-06 19:25:44"
+    },
+    {
+        "id": 549,
+        "district_id": 52,
+        "municipal_name": "Eairabati",
+        "created_at": "2019-01-06 19:26:18",
+        "updated_at": "2019-01-06 19:26:18"
+    },
+    {
+        "id": 550,
+        "district_id": 53,
+        "municipal_name": "Rolpa Municipality",
+        "created_at": "2019-01-06 19:27:09",
+        "updated_at": "2019-01-06 19:27:09"
+    },
+    {
+        "id": 551,
+        "district_id": 53,
+        "municipal_name": "Triveni",
+        "created_at": "2019-01-06 19:28:56",
+        "updated_at": "2019-01-06 19:28:56"
+    },
+    {
+        "id": 552,
+        "district_id": 53,
+        "municipal_name": "Dui Kholi",
+        "created_at": "2019-01-06 19:29:14",
+        "updated_at": "2019-01-06 19:29:14"
+    },
+    {
+        "id": 553,
+        "district_id": 53,
+        "municipal_name": "Madi",
+        "created_at": "2019-01-06 19:29:29",
+        "updated_at": "2019-01-06 19:29:29"
+    },
+    {
+        "id": 554,
+        "district_id": 53,
+        "municipal_name": "Runti Gadhi",
+        "created_at": "2019-01-06 19:29:43",
+        "updated_at": "2019-01-06 19:29:43"
+    },
+    {
+        "id": 555,
+        "district_id": 53,
+        "municipal_name": "Lungri",
+        "created_at": "2019-01-06 19:30:15",
+        "updated_at": "2019-01-06 19:30:15"
+    },
+    {
+        "id": 556,
+        "district_id": 53,
+        "municipal_name": "Sukidaha",
+        "created_at": "2019-01-06 19:30:27",
+        "updated_at": "2019-01-06 19:30:27"
+    },
+    {
+        "id": 557,
+        "district_id": 53,
+        "municipal_name": "Sunchhahari",
+        "created_at": "2019-01-06 19:31:16",
+        "updated_at": "2019-01-06 19:31:16"
+    },
+    {
+        "id": 558,
+        "district_id": 53,
+        "municipal_name": "Subarnawati",
+        "created_at": "2019-01-06 19:31:32",
+        "updated_at": "2019-01-06 19:31:32"
+    },
+    {
+        "id": 559,
+        "district_id": 53,
+        "municipal_name": "Thawang",
+        "created_at": "2019-01-06 19:31:50",
+        "updated_at": "2019-01-06 19:31:50"
+    },
+    {
+        "id": 560,
+        "district_id": 54,
+        "municipal_name": "Musikot Municipality",
+        "created_at": "2019-01-06 19:33:00",
+        "updated_at": "2019-01-06 19:33:00"
+    },
+    {
+        "id": 561,
+        "district_id": 54,
+        "municipal_name": "Chaurjahari Municipality",
+        "created_at": "2019-01-06 19:33:21",
+        "updated_at": "2019-01-06 19:33:21"
+    },
+    {
+        "id": 562,
+        "district_id": 54,
+        "municipal_name": "Aathabiskot Municipality",
+        "created_at": "2019-01-06 19:33:42",
+        "updated_at": "2019-01-06 19:33:42"
+    },
+    {
+        "id": 563,
+        "district_id": 54,
+        "municipal_name": "Putha Uttar Ganga",
+        "created_at": "2019-01-06 19:34:02",
+        "updated_at": "2019-01-06 19:34:02"
+    },
+    {
+        "id": 564,
+        "district_id": 54,
+        "municipal_name": "Bhume",
+        "created_at": "2019-01-06 19:34:20",
+        "updated_at": "2019-01-06 19:34:20"
+    },
+    {
+        "id": 565,
+        "district_id": 54,
+        "municipal_name": "Sisne",
+        "created_at": "2019-01-06 19:34:37",
+        "updated_at": "2019-01-06 19:34:37"
+    },
+    {
+        "id": 566,
+        "district_id": 54,
+        "municipal_name": "Barphikot",
+        "created_at": "2019-01-06 19:34:57",
+        "updated_at": "2019-01-06 19:34:57"
+    },
+    {
+        "id": 567,
+        "district_id": 54,
+        "municipal_name": "Triveni",
+        "created_at": "2019-01-06 19:35:18",
+        "updated_at": "2019-01-06 19:35:18"
+    },
+    {
+        "id": 568,
+        "district_id": 54,
+        "municipal_name": "Sani Bheri",
+        "created_at": "2019-01-06 19:35:35",
+        "updated_at": "2019-01-06 19:35:35"
+    },
+    {
+        "id": 569,
+        "district_id": 55,
+        "municipal_name": "Tulsipur Sub-Metropolitan",
+        "created_at": "2019-01-06 19:37:19",
+        "updated_at": "2019-01-06 19:37:19"
+    },
+    {
+        "id": 570,
+        "district_id": 55,
+        "municipal_name": "Ghorahi Sub-Metropolitan",
+        "created_at": "2019-01-06 19:37:35",
+        "updated_at": "2019-01-06 19:37:35"
+    },
+    {
+        "id": 571,
+        "district_id": 55,
+        "municipal_name": "Lamahi Municipality",
+        "created_at": "2019-01-06 19:37:54",
+        "updated_at": "2019-01-06 19:37:54"
+    },
+    {
+        "id": 572,
+        "district_id": 55,
+        "municipal_name": "Banglachuli",
+        "created_at": "2019-01-06 19:38:09",
+        "updated_at": "2019-01-06 19:38:09"
+    },
+    {
+        "id": 573,
+        "district_id": 55,
+        "municipal_name": "Dangi Sharan",
+        "created_at": "2019-01-06 19:38:26",
+        "updated_at": "2019-01-06 19:38:26"
+    },
+    {
+        "id": 574,
+        "district_id": 55,
+        "municipal_name": "Gadhawa",
+        "created_at": "2019-01-06 19:38:43",
+        "updated_at": "2019-01-06 19:38:43"
+    },
+    {
+        "id": 575,
+        "district_id": 55,
+        "municipal_name": "Rajpur",
+        "created_at": "2019-01-06 19:38:58",
+        "updated_at": "2019-01-06 19:38:58"
+    },
+    {
+        "id": 576,
+        "district_id": 55,
+        "municipal_name": "Rapti",
+        "created_at": "2019-01-06 19:39:14",
+        "updated_at": "2019-01-06 19:39:14"
+    },
+    {
+        "id": 577,
+        "district_id": 55,
+        "municipal_name": "Shanti Nagar",
+        "created_at": "2019-01-06 19:40:40",
+        "updated_at": "2019-01-06 19:40:40"
+    },
+    {
+        "id": 578,
+        "district_id": 55,
+        "municipal_name": "Babai",
+        "created_at": "2019-01-06 19:41:01",
+        "updated_at": "2019-01-06 19:41:01"
+    },
+    {
+        "id": 579,
+        "district_id": 56,
+        "municipal_name": "Nepalgunj Sub-Metropolitan",
+        "created_at": "2019-01-06 19:41:33",
+        "updated_at": "2019-01-06 19:41:33"
+    },
+    {
+        "id": 580,
+        "district_id": 56,
+        "municipal_name": "Kohalpur Municipality",
+        "created_at": "2019-01-06 19:41:50",
+        "updated_at": "2019-01-06 19:41:50"
+    },
+    {
+        "id": 581,
+        "district_id": 56,
+        "municipal_name": "Narainapur",
+        "created_at": "2019-01-06 19:42:09",
+        "updated_at": "2019-01-06 19:42:09"
+    },
+    {
+        "id": 582,
+        "district_id": 56,
+        "municipal_name": "Raptisonari",
+        "created_at": "2019-01-06 19:42:35",
+        "updated_at": "2019-01-06 19:42:35"
+    },
+    {
+        "id": 583,
+        "district_id": 56,
+        "municipal_name": "Baijanath",
+        "created_at": "2019-01-06 19:42:52",
+        "updated_at": "2019-01-06 19:42:52"
+    },
+    {
+        "id": 584,
+        "district_id": 56,
+        "municipal_name": "Khajura",
+        "created_at": "2019-01-06 19:43:08",
+        "updated_at": "2019-01-06 19:43:08"
+    },
+    {
+        "id": 585,
+        "district_id": 56,
+        "municipal_name": "Duduwa",
+        "created_at": "2019-01-06 19:43:24",
+        "updated_at": "2019-01-06 19:43:24"
+    },
+    {
+        "id": 586,
+        "district_id": 56,
+        "municipal_name": "Janaki",
+        "created_at": "2019-01-06 19:43:41",
+        "updated_at": "2019-01-06 19:43:41"
+    },
+    {
+        "id": 587,
+        "district_id": 57,
+        "municipal_name": "Gulariya Municipality",
+        "created_at": "2019-01-06 19:44:49",
+        "updated_at": "2019-01-06 19:44:49"
+    },
+    {
+        "id": 588,
+        "district_id": 57,
+        "municipal_name": "Maduvan Municipality",
+        "created_at": "2019-01-06 19:45:15",
+        "updated_at": "2019-01-06 19:45:15"
+    },
+    {
+        "id": 589,
+        "district_id": 57,
+        "municipal_name": "Rajapur Taratal Municipality",
+        "created_at": "2019-01-06 19:45:42",
+        "updated_at": "2019-01-06 19:45:42"
+    },
+    {
+        "id": 590,
+        "district_id": 57,
+        "municipal_name": "Thakura Baba Municipality",
+        "created_at": "2019-01-06 22:41:46",
+        "updated_at": "2019-01-06 22:41:46"
+    },
+    {
+        "id": 591,
+        "district_id": 57,
+        "municipal_name": "Bansgadhi Municipality",
+        "created_at": "2019-01-06 22:42:25",
+        "updated_at": "2019-01-06 22:42:25"
+    },
+    {
+        "id": 592,
+        "district_id": 57,
+        "municipal_name": "Bar Bardiya Municipality",
+        "created_at": "2019-01-06 22:42:43",
+        "updated_at": "2019-01-06 22:42:43"
+    },
+    {
+        "id": 593,
+        "district_id": 57,
+        "municipal_name": "Badhaiya Tal",
+        "created_at": "2019-01-06 22:43:37",
+        "updated_at": "2019-01-06 22:43:37"
+    },
+    {
+        "id": 594,
+        "district_id": 57,
+        "municipal_name": "Geruwa",
+        "created_at": "2019-01-06 22:44:24",
+        "updated_at": "2019-01-06 22:44:24"
+    },
+    {
+        "id": 595,
+        "district_id": 58,
+        "municipal_name": "Sharada Municipality",
+        "created_at": "2019-01-06 22:45:04",
+        "updated_at": "2019-01-06 22:45:04"
+    },
+    {
+        "id": 596,
+        "district_id": 58,
+        "municipal_name": "Bagchaur Municipality",
+        "created_at": "2019-01-06 22:45:54",
+        "updated_at": "2019-01-06 22:45:54"
+    },
+    {
+        "id": 597,
+        "district_id": 58,
+        "municipal_name": "Bangad Kupinde Municipality",
+        "created_at": "2019-01-06 22:46:35",
+        "updated_at": "2019-01-06 22:46:35"
+    },
+    {
+        "id": 598,
+        "district_id": 58,
+        "municipal_name": "Kalimati",
+        "created_at": "2019-01-06 22:47:27",
+        "updated_at": "2019-01-06 22:47:27"
+    },
+    {
+        "id": 599,
+        "district_id": 58,
+        "municipal_name": "Triveni",
+        "created_at": "2019-01-06 22:47:58",
+        "updated_at": "2019-01-06 22:47:58"
+    },
+    {
+        "id": 600,
+        "district_id": 58,
+        "municipal_name": "Kapurkot",
+        "created_at": "2019-01-06 22:48:26",
+        "updated_at": "2019-01-06 22:48:26"
+    },
+    {
+        "id": 601,
+        "district_id": 58,
+        "municipal_name": "Chhatreshwori",
+        "created_at": "2019-01-06 22:48:52",
+        "updated_at": "2019-01-06 22:48:52"
+    },
+    {
+        "id": 602,
+        "district_id": 58,
+        "municipal_name": "Dhorchaur",
+        "created_at": "2019-01-06 22:49:42",
+        "updated_at": "2019-01-06 22:49:42"
+    },
+    {
+        "id": 603,
+        "district_id": 58,
+        "municipal_name": "Kumakha Malika",
+        "created_at": "2019-01-06 22:50:02",
+        "updated_at": "2019-01-06 22:50:02"
+    },
+    {
+        "id": 604,
+        "district_id": 58,
+        "municipal_name": "Darma",
+        "created_at": "2019-01-06 22:50:22",
+        "updated_at": "2019-01-06 22:50:22"
+    },
+    {
+        "id": 605,
+        "district_id": 59,
+        "municipal_name": "Birendra Nagar Municipality",
+        "created_at": "2019-01-06 22:50:49",
+        "updated_at": "2019-01-06 22:50:49"
+    },
+    {
+        "id": 606,
+        "district_id": 59,
+        "municipal_name": "Bheri Ganga Municipality",
+        "created_at": "2019-01-06 22:51:15",
+        "updated_at": "2019-01-06 22:51:15"
+    },
+    {
+        "id": 607,
+        "district_id": 59,
+        "municipal_name": "Gurbhakot Municipality",
+        "created_at": "2019-01-06 22:53:32",
+        "updated_at": "2019-01-06 22:53:32"
+    },
+    {
+        "id": 608,
+        "district_id": 59,
+        "municipal_name": "Panchapuri Municipality",
+        "created_at": "2019-01-06 22:54:15",
+        "updated_at": "2019-01-06 22:54:15"
+    },
+    {
+        "id": 609,
+        "district_id": 59,
+        "municipal_name": "Lek Besi Municipality",
+        "created_at": "2019-01-06 22:54:39",
+        "updated_at": "2019-01-06 22:54:39"
+    },
+    {
+        "id": 610,
+        "district_id": 59,
+        "municipal_name": "Chaukune",
+        "created_at": "2019-01-06 22:55:11",
+        "updated_at": "2019-01-06 22:55:11"
+    },
+    {
+        "id": 611,
+        "district_id": 59,
+        "municipal_name": "Baraha Tal",
+        "created_at": "2019-01-06 22:55:34",
+        "updated_at": "2019-01-06 22:55:34"
+    },
+    {
+        "id": 612,
+        "district_id": 59,
+        "municipal_name": "Chingad",
+        "created_at": "2019-01-06 22:55:54",
+        "updated_at": "2019-01-06 22:55:54"
+    },
+    {
+        "id": 613,
+        "district_id": 59,
+        "municipal_name": "Simta",
+        "created_at": "2019-01-06 22:56:26",
+        "updated_at": "2019-01-06 22:56:26"
+    },
+    {
+        "id": 614,
+        "district_id": 60,
+        "municipal_name": "Narayan Municipality",
+        "created_at": "2019-01-06 22:57:25",
+        "updated_at": "2019-01-06 22:57:25"
+    },
+    {
+        "id": 615,
+        "district_id": 60,
+        "municipal_name": "Dullu Municipality",
+        "created_at": "2019-01-06 22:58:24",
+        "updated_at": "2019-01-06 22:58:24"
+    },
+    {
+        "id": 616,
+        "district_id": 60,
+        "municipal_name": "Chamunda Bindrasaini Municipality",
+        "created_at": "2019-01-06 22:58:44",
+        "updated_at": "2019-01-06 22:58:44"
+    },
+    {
+        "id": 617,
+        "district_id": 60,
+        "municipal_name": "Aathabis Municipality",
+        "created_at": "2019-01-06 22:59:14",
+        "updated_at": "2019-01-06 22:59:14"
+    },
+    {
+        "id": 618,
+        "district_id": 60,
+        "municipal_name": "Bhagawati Mai",
+        "created_at": "2019-01-06 22:59:45",
+        "updated_at": "2019-01-06 22:59:45"
+    },
+    {
+        "id": 619,
+        "district_id": 60,
+        "municipal_name": "Gurans",
+        "created_at": "2019-01-06 23:00:07",
+        "updated_at": "2019-01-06 23:00:07"
+    },
+    {
+        "id": 620,
+        "district_id": 60,
+        "municipal_name": "Dungeshwor",
+        "created_at": "2019-01-06 23:01:21",
+        "updated_at": "2019-01-06 23:01:21"
+    },
+    {
+        "id": 621,
+        "district_id": 60,
+        "municipal_name": "Naumule",
+        "created_at": "2019-01-06 23:01:36",
+        "updated_at": "2019-01-06 23:01:36"
+    },
+    {
+        "id": 622,
+        "district_id": 60,
+        "municipal_name": "Mahabu",
+        "created_at": "2019-01-06 23:01:54",
+        "updated_at": "2019-01-06 23:01:54"
+    },
+    {
+        "id": 623,
+        "district_id": 60,
+        "municipal_name": "Bairavi",
+        "created_at": "2019-01-06 23:02:47",
+        "updated_at": "2019-01-06 23:02:47"
+    },
+    {
+        "id": 624,
+        "district_id": 60,
+        "municipal_name": "Thantikandh",
+        "created_at": "2019-01-06 23:03:04",
+        "updated_at": "2019-01-06 23:03:04"
+    },
+    {
+        "id": 625,
+        "district_id": 61,
+        "municipal_name": "Bheri Municipality",
+        "created_at": "2019-01-06 23:04:00",
+        "updated_at": "2019-01-06 23:04:00"
+    },
+    {
+        "id": 626,
+        "district_id": 61,
+        "municipal_name": "Chhedagad Municipality",
+        "created_at": "2019-01-06 23:04:16",
+        "updated_at": "2019-01-06 23:04:16"
+    },
+    {
+        "id": 627,
+        "district_id": 61,
+        "municipal_name": "Triveni Nalgad Municipality",
+        "created_at": "2019-01-06 23:04:30",
+        "updated_at": "2019-01-06 23:04:30"
+    },
+    {
+        "id": 628,
+        "district_id": 61,
+        "municipal_name": "Kuse",
+        "created_at": "2019-01-06 23:04:44",
+        "updated_at": "2019-01-06 23:04:44"
+    },
+    {
+        "id": 629,
+        "district_id": 61,
+        "municipal_name": "Junichande",
+        "created_at": "2019-01-06 23:05:01",
+        "updated_at": "2019-01-06 23:05:01"
+    },
+    {
+        "id": 630,
+        "district_id": 61,
+        "municipal_name": "Barekot",
+        "created_at": "2019-01-06 23:05:25",
+        "updated_at": "2019-01-06 23:05:25"
+    },
+    {
+        "id": 631,
+        "district_id": 61,
+        "municipal_name": "Shivalaya",
+        "created_at": "2019-01-06 23:05:41",
+        "updated_at": "2019-01-06 23:05:41"
+    },
+    {
+        "id": 632,
+        "district_id": 62,
+        "municipal_name": "Thuli Bheri Municipality",
+        "created_at": "2019-01-06 23:06:47",
+        "updated_at": "2019-01-06 23:06:47"
+    },
+    {
+        "id": 633,
+        "district_id": 62,
+        "municipal_name": "Tripura Sundari Municipality",
+        "created_at": "2019-01-06 23:07:15",
+        "updated_at": "2019-01-06 23:07:15"
+    },
+    {
+        "id": 634,
+        "district_id": 62,
+        "municipal_name": "Dolpo Buddha",
+        "created_at": "2019-01-06 23:07:59",
+        "updated_at": "2019-01-06 23:07:59"
+    },
+    {
+        "id": 635,
+        "district_id": 62,
+        "municipal_name": "She-Phoksundo",
+        "created_at": "2019-01-06 23:08:17",
+        "updated_at": "2019-01-06 23:08:17"
+    },
+    {
+        "id": 636,
+        "district_id": 62,
+        "municipal_name": "Jagadulla",
+        "created_at": "2019-01-06 23:08:40",
+        "updated_at": "2019-01-06 23:08:40"
+    },
+    {
+        "id": 637,
+        "district_id": 62,
+        "municipal_name": "Mudke Chula gaun",
+        "created_at": "2019-01-06 23:09:00",
+        "updated_at": "2019-01-06 23:09:00"
+    },
+    {
+        "id": 638,
+        "district_id": 62,
+        "municipal_name": "Kaieke",
+        "created_at": "2019-01-06 23:09:34",
+        "updated_at": "2019-01-06 23:09:34"
+    },
+    {
+        "id": 639,
+        "district_id": 62,
+        "municipal_name": "Chharka Tongsong",
+        "created_at": "2019-01-06 23:10:09",
+        "updated_at": "2019-01-06 23:10:09"
+    },
+    {
+        "id": 640,
+        "district_id": 63,
+        "municipal_name": "Chandannath Municipality",
+        "created_at": "2019-01-06 23:11:34",
+        "updated_at": "2019-01-06 23:11:34"
+    },
+    {
+        "id": 641,
+        "district_id": 63,
+        "municipal_name": "Kanaka Sundari",
+        "created_at": "2019-01-06 23:11:54",
+        "updated_at": "2019-01-06 23:11:54"
+    },
+    {
+        "id": 642,
+        "district_id": 63,
+        "municipal_name": "Sinja",
+        "created_at": "2019-01-06 23:12:16",
+        "updated_at": "2019-01-06 23:12:16"
+    },
+    {
+        "id": 643,
+        "district_id": 63,
+        "municipal_name": "Hima",
+        "created_at": "2019-01-06 23:12:46",
+        "updated_at": "2019-01-06 23:12:46"
+    },
+    {
+        "id": 644,
+        "district_id": 63,
+        "municipal_name": "Tila",
+        "created_at": "2019-01-06 23:13:11",
+        "updated_at": "2019-01-06 23:13:11"
+    },
+    {
+        "id": 645,
+        "district_id": 63,
+        "municipal_name": "Guthichaur",
+        "created_at": "2019-01-06 23:13:40",
+        "updated_at": "2019-01-06 23:13:40"
+    },
+    {
+        "id": 646,
+        "district_id": 63,
+        "municipal_name": "Tatopani",
+        "created_at": "2019-01-06 23:14:00",
+        "updated_at": "2019-01-06 23:14:00"
+    },
+    {
+        "id": 647,
+        "district_id": 63,
+        "municipal_name": "Patarasi",
+        "created_at": "2019-01-06 23:14:28",
+        "updated_at": "2019-01-06 23:14:28"
+    },
+    {
+        "id": 648,
+        "district_id": 64,
+        "municipal_name": "Khandachakra Municipality",
+        "created_at": "2019-01-06 23:15:10",
+        "updated_at": "2019-01-06 23:15:10"
+    },
+    {
+        "id": 649,
+        "district_id": 64,
+        "municipal_name": "Raskot Municipality",
+        "created_at": "2019-01-06 23:15:33",
+        "updated_at": "2019-01-06 23:15:33"
+    },
+    {
+        "id": 650,
+        "district_id": 64,
+        "municipal_name": "Tila Gupha Municipality",
+        "created_at": "2019-01-06 23:17:00",
+        "updated_at": "2019-01-06 23:17:00"
+    },
+    {
+        "id": 651,
+        "district_id": 64,
+        "municipal_name": "Pachal Jharana",
+        "created_at": "2019-01-06 23:17:20",
+        "updated_at": "2019-01-06 23:17:20"
+    },
+    {
+        "id": 652,
+        "district_id": 64,
+        "municipal_name": "Sanni Triveni",
+        "created_at": "2019-01-06 23:17:41",
+        "updated_at": "2019-01-06 23:17:41"
+    },
+    {
+        "id": 653,
+        "district_id": 64,
+        "municipal_name": "Narhari Nath",
+        "created_at": "2019-01-06 23:18:40",
+        "updated_at": "2019-01-06 23:18:40"
+    },
+    {
+        "id": 654,
+        "district_id": 64,
+        "municipal_name": "Kalika",
+        "created_at": "2019-01-06 23:19:17",
+        "updated_at": "2019-01-06 23:19:17"
+    },
+    {
+        "id": 655,
+        "district_id": 64,
+        "municipal_name": "Mahawai",
+        "created_at": "2019-01-06 23:19:36",
+        "updated_at": "2019-01-06 23:19:36"
+    },
+    {
+        "id": 656,
+        "district_id": 64,
+        "municipal_name": "Palata",
+        "created_at": "2019-01-06 23:20:12",
+        "updated_at": "2019-01-06 23:20:12"
+    },
+    {
+        "id": 657,
+        "district_id": 65,
+        "municipal_name": "Chhaya Nath Rara Municipality",
+        "created_at": "2019-01-06 23:21:46",
+        "updated_at": "2019-01-06 23:21:46"
+    },
+    {
+        "id": 658,
+        "district_id": 65,
+        "municipal_name": "Mugumakarmarong",
+        "created_at": "2019-01-06 23:22:10",
+        "updated_at": "2019-01-06 23:22:10"
+    },
+    {
+        "id": 659,
+        "district_id": 65,
+        "municipal_name": "Soru",
+        "created_at": "2019-01-06 23:22:39",
+        "updated_at": "2019-01-06 23:22:39"
+    },
+    {
+        "id": 660,
+        "district_id": 65,
+        "municipal_name": "Khatyad",
+        "created_at": "2019-01-06 23:22:57",
+        "updated_at": "2019-01-06 23:22:57"
+    },
+    {
+        "id": 661,
+        "district_id": 66,
+        "municipal_name": "Simkot",
+        "created_at": "2019-01-06 23:24:15",
+        "updated_at": "2019-01-06 23:24:15"
+    },
+    {
+        "id": 662,
+        "district_id": 66,
+        "municipal_name": "Namkha",
+        "created_at": "2019-01-06 23:24:28",
+        "updated_at": "2019-01-06 23:24:28"
+    },
+    {
+        "id": 663,
+        "district_id": 66,
+        "municipal_name": "Kharpu Nath",
+        "created_at": "2019-01-06 23:24:46",
+        "updated_at": "2019-01-06 23:24:46"
+    },
+    {
+        "id": 664,
+        "district_id": 66,
+        "municipal_name": "Sarkegad",
+        "created_at": "2019-01-06 23:25:03",
+        "updated_at": "2019-01-06 23:25:03"
+    },
+    {
+        "id": 665,
+        "district_id": 66,
+        "municipal_name": "Chankheli",
+        "created_at": "2019-01-06 23:25:21",
+        "updated_at": "2019-01-06 23:25:21"
+    },
+    {
+        "id": 666,
+        "district_id": 66,
+        "municipal_name": "Adanchuli",
+        "created_at": "2019-01-06 23:25:34",
+        "updated_at": "2019-01-06 23:25:34"
+    },
+    {
+        "id": 667,
+        "district_id": 66,
+        "municipal_name": "Tanjakot",
+        "created_at": "2019-01-06 23:25:47",
+        "updated_at": "2019-01-06 23:25:47"
+    },
+    {
+        "id": 668,
+        "district_id": 67,
+        "municipal_name": "Badi Malika Municipality",
+        "created_at": "2019-01-06 23:26:42",
+        "updated_at": "2019-01-06 23:26:42"
+    },
+    {
+        "id": 669,
+        "district_id": 67,
+        "municipal_name": "Triveni Municipality",
+        "created_at": "2019-01-06 23:26:42",
+        "updated_at": "2019-01-06 23:26:42"
+    },
+    {
+        "id": 670,
+        "district_id": 67,
+        "municipal_name": "Budhi Ganga Municipality",
+        "created_at": "2019-01-06 23:27:00",
+        "updated_at": "2019-01-06 23:27:00"
+    },
+    {
+        "id": 671,
+        "district_id": 67,
+        "municipal_name": "Budhi Nanda Municipality",
+        "created_at": "2019-01-06 23:28:23",
+        "updated_at": "2019-01-06 23:28:23"
+    },
+    {
+        "id": 672,
+        "district_id": 67,
+        "municipal_name": "Gaumul",
+        "created_at": "2019-01-06 23:28:23",
+        "updated_at": "2019-01-06 23:28:23"
+    },
+    {
+        "id": 673,
+        "district_id": 67,
+        "municipal_name": "Pandav Gupha",
+        "created_at": "2019-01-06 23:28:45",
+        "updated_at": "2019-01-06 23:28:45"
+    },
+    {
+        "id": 674,
+        "district_id": 67,
+        "municipal_name": "SwamiKartik",
+        "created_at": "2019-01-06 23:29:07",
+        "updated_at": "2019-01-06 23:29:07"
+    },
+    {
+        "id": 675,
+        "district_id": 67,
+        "municipal_name": "Chhededaha",
+        "created_at": "2019-01-06 23:29:25",
+        "updated_at": "2019-01-06 23:29:25"
+    },
+    {
+        "id": 676,
+        "district_id": 67,
+        "municipal_name": "Himali",
+        "created_at": "2019-01-06 23:29:54",
+        "updated_at": "2019-01-06 23:29:54"
+    },
+    {
+        "id": 677,
+        "district_id": 68,
+        "municipal_name": "Jaya Prithvi Municipality",
+        "created_at": "2019-01-06 23:41:31",
+        "updated_at": "2019-01-06 23:41:31"
+    },
+    {
+        "id": 678,
+        "district_id": 68,
+        "municipal_name": "Bungal Municipality",
+        "created_at": "2019-01-06 23:41:52",
+        "updated_at": "2019-01-06 23:41:52"
+    },
+    {
+        "id": 679,
+        "district_id": 68,
+        "municipal_name": "Talkot",
+        "created_at": "2019-01-06 23:42:25",
+        "updated_at": "2019-01-06 23:42:25"
+    },
+    {
+        "id": 680,
+        "district_id": 68,
+        "municipal_name": "Masta",
+        "created_at": "2019-01-06 23:45:14",
+        "updated_at": "2019-01-06 23:45:14"
+    },
+    {
+        "id": 681,
+        "district_id": 68,
+        "municipal_name": "Khaptadchhanna",
+        "created_at": "2019-01-06 23:45:59",
+        "updated_at": "2019-01-06 23:45:59"
+    },
+    {
+        "id": 682,
+        "district_id": 68,
+        "municipal_name": "Thalara",
+        "created_at": "2019-01-06 23:46:22",
+        "updated_at": "2019-01-06 23:46:22"
+    },
+    {
+        "id": 683,
+        "district_id": 68,
+        "municipal_name": "Bitthadchir",
+        "created_at": "2019-01-06 23:46:43",
+        "updated_at": "2019-01-06 23:46:43"
+    },
+    {
+        "id": 684,
+        "district_id": 68,
+        "municipal_name": "Surma",
+        "created_at": "2019-01-06 23:47:03",
+        "updated_at": "2019-01-06 23:47:03"
+    },
+    {
+        "id": 685,
+        "district_id": 68,
+        "municipal_name": "Chhabis Pathibhera",
+        "created_at": "2019-01-06 23:47:19",
+        "updated_at": "2019-01-06 23:47:19"
+    },
+    {
+        "id": 686,
+        "district_id": 68,
+        "municipal_name": "Durgathali",
+        "created_at": "2019-01-06 23:47:37",
+        "updated_at": "2019-01-06 23:47:37"
+    },
+    {
+        "id": 687,
+        "district_id": 68,
+        "municipal_name": "Kedarsyun",
+        "created_at": "2019-01-06 23:49:01",
+        "updated_at": "2019-01-06 23:49:01"
+    },
+    {
+        "id": 688,
+        "district_id": 68,
+        "municipal_name": "Kanda",
+        "created_at": "2019-01-06 23:49:27",
+        "updated_at": "2019-01-06 23:49:27"
+    },
+    {
+        "id": 689,
+        "district_id": 69,
+        "municipal_name": "Mangalsen Municipality",
+        "created_at": "2019-01-06 23:49:46",
+        "updated_at": "2019-01-06 23:49:46"
+    },
+    {
+        "id": 690,
+        "district_id": 69,
+        "municipal_name": "Sanfebagar Municipality",
+        "created_at": "2019-01-06 23:50:02",
+        "updated_at": "2019-01-06 23:50:02"
+    },
+    {
+        "id": 691,
+        "district_id": 69,
+        "municipal_name": "Kamalbazar Municiplaity",
+        "created_at": "2019-01-06 23:50:18",
+        "updated_at": "2019-01-06 23:50:18"
+    },
+    {
+        "id": 692,
+        "district_id": 69,
+        "municipal_name": "Panchdeval Binayak Municiplaity",
+        "created_at": "2019-01-06 23:50:40",
+        "updated_at": "2019-01-06 23:50:40"
+    },
+    {
+        "id": 693,
+        "district_id": 69,
+        "municipal_name": "Chourpati",
+        "created_at": "2019-01-06 23:51:00",
+        "updated_at": "2019-01-06 23:51:00"
+    },
+    {
+        "id": 694,
+        "district_id": 69,
+        "municipal_name": "Mellekh",
+        "created_at": "2019-01-06 23:51:22",
+        "updated_at": "2019-01-06 23:51:22"
+    },
+    {
+        "id": 695,
+        "district_id": 69,
+        "municipal_name": "Bannigadhi Jayagadh",
+        "created_at": "2019-01-06 23:51:41",
+        "updated_at": "2019-01-06 23:51:41"
+    },
+    {
+        "id": 696,
+        "district_id": 69,
+        "municipal_name": "RamaRoshan",
+        "created_at": "2019-01-06 23:52:00",
+        "updated_at": "2019-01-06 23:52:00"
+    },
+    {
+        "id": 697,
+        "district_id": 69,
+        "municipal_name": "Dhakari",
+        "created_at": "2019-01-06 23:52:20",
+        "updated_at": "2019-01-06 23:52:20"
+    },
+    {
+        "id": 698,
+        "district_id": 69,
+        "municipal_name": "Turmakhand",
+        "created_at": "2019-01-06 23:54:18",
+        "updated_at": "2019-01-06 23:54:18"
+    },
+    {
+        "id": 699,
+        "district_id": 70,
+        "municipal_name": "Dipayal-Silgadi Municipality",
+        "created_at": "2019-01-06 23:55:41",
+        "updated_at": "2019-01-06 23:55:41"
+    },
+    {
+        "id": 700,
+        "district_id": 70,
+        "municipal_name": "Shikhar Municipality",
+        "created_at": "2019-01-06 23:56:00",
+        "updated_at": "2019-01-06 23:56:00"
+    },
+    {
+        "id": 701,
+        "district_id": 70,
+        "municipal_name": "Purbi Chouki",
+        "created_at": "2019-01-06 23:56:20",
+        "updated_at": "2019-01-06 23:56:20"
+    },
+    {
+        "id": 702,
+        "district_id": 70,
+        "municipal_name": "Badikedar",
+        "created_at": "2019-01-06 23:56:48",
+        "updated_at": "2019-01-06 23:56:48"
+    },
+    {
+        "id": 703,
+        "district_id": 70,
+        "municipal_name": "Jorayal",
+        "created_at": "2019-01-06 23:58:17",
+        "updated_at": "2019-01-06 23:58:17"
+    },
+    {
+        "id": 704,
+        "district_id": 70,
+        "municipal_name": "Sayal",
+        "created_at": "2019-01-06 23:58:42",
+        "updated_at": "2019-01-06 23:58:42"
+    },
+    {
+        "id": 705,
+        "district_id": 70,
+        "municipal_name": "Aadarsha",
+        "created_at": "2019-01-06 23:59:00",
+        "updated_at": "2019-01-06 23:59:00"
+    },
+    {
+        "id": 706,
+        "district_id": 70,
+        "municipal_name": "K.I. Singh",
+        "created_at": "2019-01-06 23:59:16",
+        "updated_at": "2019-01-06 23:59:16"
+    },
+    {
+        "id": 707,
+        "district_id": 70,
+        "municipal_name": "Bogtan",
+        "created_at": "2019-01-06 23:59:45",
+        "updated_at": "2019-01-06 23:59:45"
+    },
+    {
+        "id": 708,
+        "district_id": 71,
+        "municipal_name": "Dhangadhi Sub-Metropolitan",
+        "created_at": "2019-01-07 00:02:04",
+        "updated_at": "2019-01-07 00:02:04"
+    },
+    {
+        "id": 709,
+        "district_id": 71,
+        "municipal_name": "Tikapur Muncipality",
+        "created_at": "2019-01-07 00:03:45",
+        "updated_at": "2019-01-07 00:03:45"
+    },
+    {
+        "id": 710,
+        "district_id": 71,
+        "municipal_name": "Ghodaghodi Municipality",
+        "created_at": "2019-01-07 00:05:34",
+        "updated_at": "2019-01-07 00:05:34"
+    },
+    {
+        "id": 711,
+        "district_id": 71,
+        "municipal_name": "Lamki-Chuha Municipality",
+        "created_at": "2019-01-07 00:06:36",
+        "updated_at": "2019-01-07 00:06:36"
+    },
+    {
+        "id": 712,
+        "district_id": 71,
+        "municipal_name": "Bhajani Municipality",
+        "created_at": "2019-01-07 00:06:58",
+        "updated_at": "2019-01-07 00:06:58"
+    },
+    {
+        "id": 713,
+        "district_id": 71,
+        "municipal_name": "Godavari Municipality",
+        "created_at": "2019-01-07 00:07:14",
+        "updated_at": "2019-01-07 00:07:14"
+    },
+    {
+        "id": 714,
+        "district_id": 71,
+        "municipal_name": "Gauri Ganga Municipality",
+        "created_at": "2019-01-07 00:07:38",
+        "updated_at": "2019-01-07 00:07:38"
+    },
+    {
+        "id": 715,
+        "district_id": 71,
+        "municipal_name": "Janaki",
+        "created_at": "2019-01-07 00:08:05",
+        "updated_at": "2019-01-07 00:08:05"
+    },
+    {
+        "id": 716,
+        "district_id": 71,
+        "municipal_name": "Bardagoriya",
+        "created_at": "2019-01-07 00:08:58",
+        "updated_at": "2019-01-07 00:08:58"
+    },
+    {
+        "id": 717,
+        "district_id": 71,
+        "municipal_name": "Mohanyal",
+        "created_at": "2019-01-07 00:09:28",
+        "updated_at": "2019-01-07 00:09:28"
+    },
+    {
+        "id": 718,
+        "district_id": 71,
+        "municipal_name": "Kailari",
+        "created_at": "2019-01-07 00:10:23",
+        "updated_at": "2019-01-07 00:10:23"
+    },
+    {
+        "id": 719,
+        "district_id": 71,
+        "municipal_name": "Joshipur",
+        "created_at": "2019-01-07 00:11:07",
+        "updated_at": "2019-01-07 00:11:07"
+    },
+    {
+        "id": 720,
+        "district_id": 71,
+        "municipal_name": "Chure",
+        "created_at": "2019-01-07 00:11:37",
+        "updated_at": "2019-01-07 00:11:37"
+    },
+    {
+        "id": 721,
+        "district_id": 72,
+        "municipal_name": "Bhimdatta Municipality",
+        "created_at": "2019-01-07 00:13:45",
+        "updated_at": "2019-01-07 00:13:45"
+    },
+    {
+        "id": 722,
+        "district_id": 72,
+        "municipal_name": "Punarbas Municipality",
+        "created_at": "2019-01-07 00:14:07",
+        "updated_at": "2019-01-07 00:14:07"
+    },
+    {
+        "id": 723,
+        "district_id": 72,
+        "municipal_name": "Bedkot Municipality",
+        "created_at": "2019-01-07 00:14:26",
+        "updated_at": "2019-01-07 00:14:26"
+    },
+    {
+        "id": 724,
+        "district_id": 72,
+        "municipal_name": "Mahakali Municipality",
+        "created_at": "2019-01-07 00:14:45",
+        "updated_at": "2019-01-07 00:14:45"
+    },
+    {
+        "id": 725,
+        "district_id": 72,
+        "municipal_name": "Shuklaphanta Municipality",
+        "created_at": "2019-01-07 00:15:07",
+        "updated_at": "2019-01-07 00:15:07"
+    },
+    {
+        "id": 726,
+        "district_id": 72,
+        "municipal_name": "Belauri Municipality",
+        "created_at": "2019-01-07 00:15:25",
+        "updated_at": "2019-01-07 00:15:25"
+    },
+    {
+        "id": 727,
+        "district_id": 72,
+        "municipal_name": "Krishnapur Municipality",
+        "created_at": "2019-01-07 00:16:02",
+        "updated_at": "2019-01-07 00:16:02"
+    },
+    {
+        "id": 728,
+        "district_id": 72,
+        "municipal_name": "Beldandi",
+        "created_at": "2019-01-07 00:16:30",
+        "updated_at": "2019-01-07 00:16:30"
+    },
+    {
+        "id": 729,
+        "district_id": 72,
+        "municipal_name": "Laljhadi",
+        "created_at": "2019-01-07 00:17:32",
+        "updated_at": "2019-01-07 00:17:32"
+    },
+    {
+        "id": 730,
+        "district_id": 73,
+        "municipal_name": "Amargadhi Municipality",
+        "created_at": "2019-01-07 00:17:58",
+        "updated_at": "2019-01-07 00:17:58"
+    },
+    {
+        "id": 731,
+        "district_id": 73,
+        "municipal_name": "Parashuram Municipality",
+        "created_at": "2019-01-07 00:18:11",
+        "updated_at": "2019-01-07 00:18:11"
+    },
+    {
+        "id": 732,
+        "district_id": 73,
+        "municipal_name": "Aalitaal",
+        "created_at": "2019-01-07 00:18:30",
+        "updated_at": "2019-01-07 00:18:30"
+    },
+    {
+        "id": 733,
+        "district_id": 73,
+        "municipal_name": "Bhageshwor",
+        "created_at": "2019-01-07 00:18:49",
+        "updated_at": "2019-01-07 00:18:49"
+    },
+    {
+        "id": 734,
+        "district_id": 73,
+        "municipal_name": "Navadurga",
+        "created_at": "2019-01-07 00:19:07",
+        "updated_at": "2019-01-07 00:19:07"
+    },
+    {
+        "id": 735,
+        "district_id": 73,
+        "municipal_name": "Ajaymeru",
+        "created_at": "2019-01-07 00:19:22",
+        "updated_at": "2019-01-07 00:19:22"
+    },
+    {
+        "id": 736,
+        "district_id": 73,
+        "municipal_name": "Ganyapdhura",
+        "created_at": "2019-01-07 00:20:42",
+        "updated_at": "2019-01-07 00:20:42"
+    },
+    {
+        "id": 737,
+        "district_id": 74,
+        "municipal_name": "Dasharath Chanda Municipality",
+        "created_at": "2019-01-07 00:21:41",
+        "updated_at": "2019-01-07 00:21:41"
+    },
+    {
+        "id": 738,
+        "district_id": 74,
+        "municipal_name": "Patan Municipality",
+        "created_at": "2019-01-07 00:22:19",
+        "updated_at": "2019-01-07 00:22:19"
+    },
+    {
+        "id": 739,
+        "district_id": 74,
+        "municipal_name": "Melauli Municipality",
+        "created_at": "2019-01-07 00:22:33",
+        "updated_at": "2019-01-07 00:22:33"
+    },
+    {
+        "id": 740,
+        "district_id": 74,
+        "municipal_name": "Purchaundi Municipality",
+        "created_at": "2019-01-07 00:22:51",
+        "updated_at": "2019-01-07 00:22:51"
+    },
+    {
+        "id": 741,
+        "district_id": 74,
+        "municipal_name": "Surnaiya",
+        "created_at": "2019-01-07 00:23:08",
+        "updated_at": "2019-01-07 00:23:08"
+    },
+    {
+        "id": 742,
+        "district_id": 74,
+        "municipal_name": "Sigas",
+        "created_at": "2019-01-07 00:23:45",
+        "updated_at": "2019-01-07 00:23:45"
+    },
+    {
+        "id": 743,
+        "district_id": 74,
+        "municipal_name": "Shivanath",
+        "created_at": "2019-01-07 00:24:27",
+        "updated_at": "2019-01-07 00:24:27"
+    },
+    {
+        "id": 744,
+        "district_id": 74,
+        "municipal_name": "Pancheshwor",
+        "created_at": "2019-01-07 00:24:41",
+        "updated_at": "2019-01-07 00:24:41"
+    },
+    {
+        "id": 745,
+        "district_id": 74,
+        "municipal_name": "Dogada Kedar",
+        "created_at": "2019-01-07 00:25:00",
+        "updated_at": "2019-01-07 00:25:00"
+    },
+    {
+        "id": 746,
+        "district_id": 74,
+        "municipal_name": "Dilasaini ",
+        "created_at": "2019-01-07 00:25:00",
+        "updated_at": "2019-01-07 00:25:00"
+    },
+    {
+        "id": 747,
+        "district_id": 75,
+        "municipal_name": "Mahakali Municipality",
+        "created_at": "2019-01-07 00:27:31",
+        "updated_at": "2019-01-07 00:27:31"
+    },
+    {
+        "id": 748,
+        "district_id": 75,
+        "municipal_name": "Sailya Shikhar Municipality",
+        "created_at": "2019-01-07 00:27:50",
+        "updated_at": "2019-01-07 00:27:50"
+    },
+    {
+        "id": 749,
+        "district_id": 75,
+        "municipal_name": "Malikarjun",
+        "created_at": "2019-01-07 00:28:02",
+        "updated_at": "2019-01-07 00:28:02"
+    },
+    {
+        "id": 750,
+        "district_id": 75,
+        "municipal_name": "Api Himal",
+        "created_at": "2019-01-07 00:28:15",
+        "updated_at": "2019-01-07 00:28:15"
+    },
+    {
+        "id": 751,
+        "district_id": 75,
+        "municipal_name": "Duhun",
+        "created_at": "2019-01-07 00:28:27",
+        "updated_at": "2019-01-07 00:28:27"
+    },
+    {
+        "id": 752,
+        "district_id": 75,
+        "municipal_name": "Naugad",
+        "created_at": "2019-01-07 00:28:27",
+        "updated_at": "2019-01-07 00:28:27"
+    },
+    {
+        "id": 753,
+        "district_id": 75,
+        "municipal_name": "Marma",
+        "created_at": "2019-01-07 00:29:39",
+        "updated_at": "2019-01-07 00:29:39"
+    },
+    {
+        "id": 754,
+        "district_id": 75,
+        "municipal_name": "Lekam",
+        "created_at": "2019-01-07 00:29:59",
+        "updated_at": "2019-01-07 00:29:59"
+    },
+    {
+        "id": 755,
+        "district_id": 75,
+        "municipal_name": "Byans",
+        "created_at": "2019-01-07 00:30:13",
+        "updated_at": "2019-01-07 00:30:13"
+    }
+]

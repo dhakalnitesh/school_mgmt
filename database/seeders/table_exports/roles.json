@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "name": "Superadmin",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 2,
+        "name": "Admin",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 3,
+        "name": "Accountant",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 4,
+        "name": "Teacher",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 5,
+        "name": "Student",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    }
+]

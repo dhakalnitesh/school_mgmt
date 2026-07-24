@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1,
+        "vehicle_number": "BA 1 KHA 2764",
+        "vehicle_type": "Bus",
+        "seat_capacity": 45,
+        "driver_id": 1,
+        "conductor_id": 2,
+        "status": "active",
+        "created_at": "2026-07-09 07:25:18",
+        "updated_at": "2026-07-09 07:25:18"
+    },
+    {
+        "id": 2,
+        "vehicle_number": "BA 1 KHA 2767",
+        "vehicle_type": "Bus",
+        "seat_capacity": 36,
+        "driver_id": 3,
+        "conductor_id": 4,
+        "status": "active",
+        "created_at": "2026-07-09 08:00:50",
+        "updated_at": "2026-07-09 08:00:50"
+    },
+    {
+        "id": 3,
+        "vehicle_number": "BA 1 KHA 2323",
+        "vehicle_type": "Van",
+        "seat_capacity": 25,
+        "driver_id": 5,
+        "conductor_id": 6,
+        "status": "active",
+        "created_at": "2026-07-09 08:19:17",
+        "updated_at": "2026-07-09 08:19:17"
+    }
+]

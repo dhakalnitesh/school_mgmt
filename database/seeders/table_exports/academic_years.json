@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "2082\/83",
+        "start_date": "2025-04-21",
+        "end_date": "2026-04-16",
+        "is_active": 0,
+        "start_miti": "2082-01-08",
+        "end_miti": "2083-01-03",
+        "number_of_terms": 4,
+        "created_at": "2026-07-06 07:47:29",
+        "updated_at": "2026-07-09 06:35:35"
+    },
+    {
+        "id": 2,
+        "name": "2083\/84",
+        "start_date": "2026-05-04",
+        "end_date": "2027-04-23",
+        "is_active": 1,
+        "start_miti": "2083-01-21",
+        "end_miti": "2084-01-10",
+        "number_of_terms": 4,
+        "created_at": "2026-07-06 07:48:37",
+        "updated_at": "2026-07-09 06:35:35"
+    }
+]

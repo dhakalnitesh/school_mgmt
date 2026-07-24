@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "grade_id": 1,
+        "subject_id": 1,
+        "sort_order": null,
+        "created_at": "2026-07-06 07:51:02",
+        "updated_at": "2026-07-06 07:51:02"
+    },
+    {
+        "id": 2,
+        "grade_id": 1,
+        "subject_id": 2,
+        "sort_order": null,
+        "created_at": "2026-07-06 07:51:02",
+        "updated_at": "2026-07-06 07:51:02"
+    },
+    {
+        "id": 3,
+        "grade_id": 2,
+        "subject_id": 1,
+        "sort_order": null,
+        "created_at": "2026-07-06 07:51:20",
+        "updated_at": "2026-07-06 07:51:20"
+    },
+    {
+        "id": 4,
+        "grade_id": 2,
+        "subject_id": 3,
+        "sort_order": null,
+        "created_at": "2026-07-06 07:52:04",
+        "updated_at": "2026-07-06 07:52:04"
+    },
+    {
+        "id": 5,
+        "grade_id": 1,
+        "subject_id": 3,
+        "sort_order": null,
+        "created_at": "2026-07-06 07:52:21",
+        "updated_at": "2026-07-06 07:52:21"
+    }
+]

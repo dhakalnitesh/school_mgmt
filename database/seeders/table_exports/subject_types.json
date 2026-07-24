@@ -1,0 +1,134 @@
+[
+    {
+        "id": 1,
+        "name": "Major",
+        "th_fm": "100",
+        "th_pm": "40",
+        "pr_fm": null,
+        "pr_pm": null,
+        "credit_hours": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 2,
+        "name": "Minor",
+        "th_fm": "100",
+        "th_pm": "40",
+        "pr_fm": null,
+        "pr_pm": null,
+        "credit_hours": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 3,
+        "name": "Optional",
+        "th_fm": "100",
+        "th_pm": "40",
+        "pr_fm": null,
+        "pr_pm": null,
+        "credit_hours": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 4,
+        "name": "major with practical",
+        "th_fm": "80",
+        "th_pm": "32",
+        "pr_fm": "20",
+        "pr_pm": "10",
+        "credit_hours": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 5,
+        "name": "minor with practical",
+        "th_fm": "40",
+        "th_pm": "12",
+        "pr_fm": "10",
+        "pr_pm": "4",
+        "credit_hours": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 6,
+        "name": "optional with practical",
+        "th_fm": "80",
+        "th_pm": "32",
+        "pr_fm": "20",
+        "pr_pm": "10",
+        "credit_hours": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 7,
+        "name": "Major",
+        "th_fm": "100",
+        "th_pm": "40",
+        "pr_fm": null,
+        "pr_pm": null,
+        "credit_hours": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 8,
+        "name": "Minor",
+        "th_fm": "100",
+        "th_pm": "40",
+        "pr_fm": null,
+        "pr_pm": null,
+        "credit_hours": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 9,
+        "name": "Optional",
+        "th_fm": "100",
+        "th_pm": "40",
+        "pr_fm": null,
+        "pr_pm": null,
+        "credit_hours": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 10,
+        "name": "major with practical",
+        "th_fm": "80",
+        "th_pm": "32",
+        "pr_fm": "20",
+        "pr_pm": "10",
+        "credit_hours": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 11,
+        "name": "minor with practical",
+        "th_fm": "80",
+        "th_pm": "32",
+        "pr_fm": "20",
+        "pr_pm": "10",
+        "credit_hours": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 12,
+        "name": "optional with practical",
+        "th_fm": "80",
+        "th_pm": "32",
+        "pr_fm": "20",
+        "pr_pm": "10",
+        "credit_hours": null,
+        "created_at": null,
+        "updated_at": null
+    }
+]

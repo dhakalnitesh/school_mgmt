@@ -1,0 +1,90 @@
+[
+    {
+        "id": 1,
+        "grade_letter": "B",
+        "min_percentage": "60.00",
+        "max_percentage": "69.99",
+        "grade_point": "3.21",
+        "is_passing": 1,
+        "is_active": 1,
+        "created_at": "2026-07-09 08:22:55",
+        "updated_at": "2026-07-09 08:22:55"
+    },
+    {
+        "id": 2,
+        "grade_letter": "A+",
+        "min_percentage": "90.00",
+        "max_percentage": "100.00",
+        "grade_point": "4.00",
+        "is_passing": 1,
+        "is_active": 1,
+        "created_at": "2026-07-09 08:22:55",
+        "updated_at": "2026-07-09 08:22:55"
+    },
+    {
+        "id": 3,
+        "grade_letter": "B+",
+        "min_percentage": "70.00",
+        "max_percentage": "79.99",
+        "grade_point": "3.60",
+        "is_passing": 1,
+        "is_active": 1,
+        "created_at": "2026-07-09 08:22:55",
+        "updated_at": "2026-07-09 08:22:55"
+    },
+    {
+        "id": 4,
+        "grade_letter": "A",
+        "min_percentage": "80.00",
+        "max_percentage": "89.99",
+        "grade_point": "3.60",
+        "is_passing": 1,
+        "is_active": 1,
+        "created_at": "2026-07-09 08:22:55",
+        "updated_at": "2026-07-09 08:22:55"
+    },
+    {
+        "id": 5,
+        "grade_letter": "C+",
+        "min_percentage": "50.00",
+        "max_percentage": "59.99",
+        "grade_point": "2.40",
+        "is_passing": 1,
+        "is_active": 1,
+        "created_at": "2026-07-09 08:22:55",
+        "updated_at": "2026-07-09 08:22:55"
+    },
+    {
+        "id": 6,
+        "grade_letter": "C",
+        "min_percentage": "40.00",
+        "max_percentage": "49.99",
+        "grade_point": "2.00",
+        "is_passing": 1,
+        "is_active": 1,
+        "created_at": "2026-07-09 08:22:55",
+        "updated_at": "2026-07-09 08:22:55"
+    },
+    {
+        "id": 7,
+        "grade_letter": "D",
+        "min_percentage": "35.00",
+        "max_percentage": "39.99",
+        "grade_point": "1.60",
+        "is_passing": 1,
+        "is_active": 1,
+        "created_at": "2026-07-09 08:22:55",
+        "updated_at": "2026-07-09 08:22:55"
+    },
+    {
+        "id": 8,
+        "grade_letter": "F",
+        "min_percentage": "0.00",
+        "max_percentage": "34.99",
+        "grade_point": "0.00",
+        "is_passing": 0,
+        "is_active": 1,
+        "created_at": "2026-07-09 08:22:55",
+        "updated_at": "2026-07-09 08:22:55"
+    }
+]

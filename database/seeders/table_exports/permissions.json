@@ -1,0 +1,667 @@
+[
+    {
+        "id": 1,
+        "name": "create-student",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 2,
+        "name": "view-student",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 3,
+        "name": "edit-student",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 4,
+        "name": "delete-student",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 5,
+        "name": "create-staff",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 6,
+        "name": "view-staff",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 7,
+        "name": "edit-staff",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 8,
+        "name": "delete-staff",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 9,
+        "name": "create-grade",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 10,
+        "name": "view-grade",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 11,
+        "name": "edit-grade",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 12,
+        "name": "delete-grade",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 13,
+        "name": "create-section",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 14,
+        "name": "view-section",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 15,
+        "name": "edit-section",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 16,
+        "name": "delete-section",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 17,
+        "name": "create-subject",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 18,
+        "name": "view-subject",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 19,
+        "name": "edit-subject",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 20,
+        "name": "delete-subject",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 21,
+        "name": "create-fee-type",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 22,
+        "name": "view-fee-type",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 23,
+        "name": "edit-fee-type",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 24,
+        "name": "delete-fee-type",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 25,
+        "name": "create-fee-structure",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 26,
+        "name": "view-fee-structure",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 27,
+        "name": "edit-fee-structure",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 28,
+        "name": "delete-fee-structure",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 29,
+        "name": "create-fee-discount",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 30,
+        "name": "view-fee-discount",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 31,
+        "name": "edit-fee-discount",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 32,
+        "name": "delete-fee-discount",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 33,
+        "name": "create-fee-assignment",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 34,
+        "name": "view-fee-assignment",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 35,
+        "name": "edit-fee-assignment",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 36,
+        "name": "delete-fee-assignment",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 37,
+        "name": "reconcile-fee-assignment",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 38,
+        "name": "create-billing",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 39,
+        "name": "view-billing",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 40,
+        "name": "cancel-billing",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 41,
+        "name": "print-billing",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 42,
+        "name": "mark-attendance",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 43,
+        "name": "view-attendance",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 44,
+        "name": "create-academic-year",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 45,
+        "name": "view-academic-year",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 46,
+        "name": "edit-academic-year",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 47,
+        "name": "delete-academic-year",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 48,
+        "name": "create-transport",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 49,
+        "name": "view-transport",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 50,
+        "name": "edit-transport",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 51,
+        "name": "delete-transport",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 52,
+        "name": "create-vehicle",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 53,
+        "name": "view-vehicle",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 54,
+        "name": "edit-vehicle",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 55,
+        "name": "delete-vehicle",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 56,
+        "name": "create-transport-route",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 57,
+        "name": "view-transport-route",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 58,
+        "name": "edit-transport-route",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 59,
+        "name": "delete-transport-route",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 60,
+        "name": "create-transport-station",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 61,
+        "name": "view-transport-station",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 62,
+        "name": "edit-transport-station",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 63,
+        "name": "delete-transport-station",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 64,
+        "name": "create-student-type",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 65,
+        "name": "view-student-type",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 66,
+        "name": "edit-student-type",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 67,
+        "name": "delete-student-type",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 68,
+        "name": "create-student-category",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 69,
+        "name": "view-student-category",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 70,
+        "name": "edit-student-category",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 71,
+        "name": "delete-student-category",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 72,
+        "name": "create-exam-type",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 73,
+        "name": "view-exam-type",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 74,
+        "name": "edit-exam-type",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 75,
+        "name": "delete-exam-type",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 76,
+        "name": "create-exam-schedule",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 77,
+        "name": "view-exam-schedule",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 78,
+        "name": "edit-exam-schedule",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 79,
+        "name": "delete-exam-schedule",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 80,
+        "name": "create-exam-mark",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 81,
+        "name": "view-exam-mark",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 82,
+        "name": "edit-exam-mark",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 83,
+        "name": "view-exam-result",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 84,
+        "name": "create-user",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 85,
+        "name": "view-user",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 86,
+        "name": "edit-user",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 87,
+        "name": "delete-user",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 88,
+        "name": "create-role",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 89,
+        "name": "view-role",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 90,
+        "name": "edit-role",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 91,
+        "name": "delete-role",
+        "guard_name": "web",
+        "created_at": "2026-07-06 07:46:04",
+        "updated_at": "2026-07-06 07:46:04"
+    },
+    {
+        "id": 92,
+        "name": "create-exam-grade-boundary",
+        "guard_name": "web",
+        "created_at": "2026-07-08 06:52:12",
+        "updated_at": "2026-07-08 06:52:12"
+    },
+    {
+        "id": 93,
+        "name": "view-exam-grade-boundary",
+        "guard_name": "web",
+        "created_at": "2026-07-08 06:52:12",
+        "updated_at": "2026-07-08 06:52:12"
+    },
+    {
+        "id": 94,
+        "name": "edit-exam-grade-boundary",
+        "guard_name": "web",
+        "created_at": "2026-07-08 06:52:12",
+        "updated_at": "2026-07-08 06:52:12"
+    },
+    {
+        "id": 95,
+        "name": "delete-exam-grade-boundary",
+        "guard_name": "web",
+        "created_at": "2026-07-08 06:52:12",
+        "updated_at": "2026-07-08 06:52:12"
+    }
+]
